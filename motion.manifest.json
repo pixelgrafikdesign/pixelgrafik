@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "measured": false,
+  "sections": [
+    {
+      "id": "band",
+      "component": "Section01",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section02",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section03",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section04",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section05",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section06",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section07",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section08",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section09",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "process",
+      "component": "Section10",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section11",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    },
+    {
+      "id": "band",
+      "component": "Section12",
+      "measured": false,
+      "triggers": [],
+      "initialHidden": [],
+      "animatedSelectors": []
+    }
+  ],
+  "pageTriggers": [],
+  "pageAnimatedSelectors": []
+}
