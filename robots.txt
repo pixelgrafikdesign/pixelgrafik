@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://robertbg.github.io/pixelgrafik-portfolio/sitemap.xml
+Sitemap: https://pixelgrafikdesign.github.io/pixelgrafik/sitemap.xml
