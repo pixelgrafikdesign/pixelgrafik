@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://pixelgrafik.ai.studio/sitemap.xml
 Sitemap: https://pixelgrafik.ai.studio/sitemap.txt
+Sitemap: https://pixelgrafikdesign.github.io/pixelgrafik/sitemap-github.xml
