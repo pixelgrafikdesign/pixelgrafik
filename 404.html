@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | pixelGrafik</title>
   <meta name="robots" content="noindex">
-  <link rel="stylesheet" crossorigin href="./assets/main-B-9Ut0cr.css">
+  <link rel="stylesheet" crossorigin href="https://pixelgrafik.ai.studio/assets/main-B-9Ut0cr.css">
   <style>
     .nf{max-width:1000px;margin:0 auto;padding:clamp(70px,12vh,150px) var(--gutter) 120px;min-height:62vh}
     .nf-num{font-size:clamp(130px,26vw,340px);line-height:.78;font-weight:600;letter-spacing:-.08em;color:#d9d9d5;margin-bottom:18px}
@@ -22,9 +22,9 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="./">pixelGrafik<sup>&reg;</sup><span class="brand-sub">Design Expert</span></a>
+    <a class="brand" href="https://pixelgrafik.ai.studio/" data-route="">pixelGrafik<sup>&reg;</sup><span class="brand-sub">Design Expert</span></a>
     <nav class="header-nav" aria-label="Main navigation">
-      <a href="./">Home</a><a href="./work.html">Work</a><a href="./testimonials.html">Testimonials</a><a href="./#contact">Contact</a>
+      <a href="https://pixelgrafik.ai.studio/" data-route="">Home</a><a href="https://pixelgrafik.ai.studio/work.html" data-route="work.html">Work</a><a href="https://pixelgrafik.ai.studio/testimonials.html" data-route="testimonials.html">Testimonials</a><a href="https://pixelgrafik.ai.studio/#contact" data-route="#contact">Contact</a>
     </nav>
   </header>
   <main class="nf">
@@ -33,14 +33,22 @@
     <h1>This page has wandered off.</h1>
     <p>The link you followed doesn&rsquo;t exist or has moved. Let&rsquo;s get you back to the work that matters.</p>
     <div class="nf-links">
-      <a class="nf-btn" href="./">Back to home</a>
-      <a class="nf-btn" href="./work.html">View work</a>
-      <a class="nf-btn" href="./#contact">Start a project</a>
+      <a class="nf-btn" href="https://pixelgrafik.ai.studio/" data-route="">Back to home</a>
+      <a class="nf-btn" href="https://pixelgrafik.ai.studio/work.html" data-route="work.html">View work</a>
+      <a class="nf-btn" href="https://pixelgrafik.ai.studio/#contact" data-route="#contact">Start a project</a>
     </div>
   </main>
   <footer class="nf-footer">
     <span>&copy; 2026 Rajeev Srivastava &middot; pixelGrafik</span>
     <a href="mailto:pixelgrafik.designex@gmail.com">pixelgrafik.designex@gmail.com</a>
   </footer>
+  <script>
+    (function () {
+      var base = location.pathname.indexOf('/pixelgrafik/') === 0 ? '/pixelgrafik/' : '/';
+      document.querySelectorAll('[data-route]').forEach(function (a) {
+        a.href = base + a.getAttribute('data-route');
+      });
+    })();
+  </script>
 </body>
 </html>
