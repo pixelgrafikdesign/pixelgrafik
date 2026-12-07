@@ -4,3 +4,4 @@ https://pixelgrafik.ai.studio/testimonials.html
 https://pixelgrafik.ai.studio/blog-post-01.html
 https://pixelgrafikdesign.github.io/pixelgrafik/blog-post-02.html
 https://pixelgrafikdesign.github.io/pixelgrafik/blog-post-03.html
+https://pixelgrafikdesign.github.io/pixelgrafik/blog-post-04.html
