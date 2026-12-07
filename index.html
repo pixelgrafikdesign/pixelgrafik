@@ -77,6 +77,20 @@
     .footer-legal{display:flex;gap:18px;flex-wrap:wrap}
     html{scroll-padding-top:140px}
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://pixelgrafikdesign.github.io/pixelgrafik/index.html"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <a class="sr-only" href="#main">Skip to content</a>
@@ -109,6 +123,8 @@
 </div>
 
 <main id="main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><span aria-current="page">Home</span></li></ol></nav>
+
   <!-- Hero -->
   <section class="hero" id="top">
     <div class="hero-copy">
