@@ -13,3 +13,7 @@ https://pixelgrafikdesign.github.io/pixelgrafik/social-media-design.html
 https://pixelgrafikdesign.github.io/pixelgrafik/advertising-marketing-design.html
 https://pixelgrafikdesign.github.io/pixelgrafik/website-banner-design.html
 https://pixelgrafikdesign.github.io/pixelgrafik/print-design.html
+https://pixelgrafikdesign.github.io/pixelgrafik/about.html
+https://pixelgrafikdesign.github.io/pixelgrafik/case-study-banyan-interiors.html
+https://pixelgrafikdesign.github.io/pixelgrafik/case-study-alpha-omega-peptide.html
+https://pixelgrafikdesign.github.io/pixelgrafik/case-study-boardwalk-realty.html
