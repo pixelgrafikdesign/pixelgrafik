@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pixelgrafik.ai.studio/sitemap.xml
-Sitemap: https://pixelgrafikdesign.github.io/pixelgrafik/sitemap-github.xml
