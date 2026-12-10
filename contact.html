@@ -54,6 +54,7 @@
     .c-submit:hover{background:var(--ink-soft);border-color:var(--ink-soft)}
     .c-honey{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;border:0}
     .c-status{grid-column:1/-1;font-size:13px;color:var(--muted);min-height:18px}
+    .c-success{border:1px solid var(--ink);padding:14px 18px;margin:24px 0 0;font-size:14px}
     .c-next{margin-top:64px;border-top:1px solid var(--line);padding-top:36px}
     .c-next h2,.c-direct h2{font-size:clamp(26px,3.4vw,44px);font-weight:500;letter-spacing:-.035em;margin-bottom:20px}
     .c-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
@@ -103,8 +104,10 @@
     <p class="body-copy">Tell us about your vision, your goals and the kind of impact you want to make.</p>
 
     <h2 style="font-size:clamp(24px,3vw,40px);font-weight:500;letter-spacing:-.035em;margin-top:48px">Start a Project</h2>
+    <p class="c-success" id="contact-success" hidden>Thank you - your enquiry has been sent. We will be in touch shortly.</p>
     <form class="c-form" action="https://formspree.io/f/mrpqwvry" method="POST">
       <input type="hidden" name="_subject" value="New project enquiry - pixelGrafik">
+      <input type="hidden" name="_next" value="https://pixelgrafikdesign.github.io/pixelgrafik/contact.html?sent=1">
       <input class="c-honey" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="c-field"><label for="name">Your Name</label><input id="name" name="name" type="text" required></div>
       <div class="c-field"><label for="email">Email Address</label><input id="email" name="email" type="email" required></div>
@@ -176,30 +179,23 @@
 (function () {
   var form = document.querySelector('.c-form');
   if (!form) return;
-  var started = Date.now();
   var status = document.getElementById('contact-status');
+  var success = document.getElementById('contact-success');
+  if (success && /[?&]sent=1/.test(location.search)) success.hidden = false;
   form.addEventListener('submit', function (e) {
     var honey = form.querySelector('[name="_gotcha"]');
     if (honey && honey.value) { e.preventDefault(); return; }
-    if (Date.now() - started < 3000) {
-      e.preventDefault();
-      status.textContent = 'Please take a moment before sending your enquiry.';
-      return;
-    }
     var msg = form.querySelector('#message');
     if (msg && msg.value.trim().length < 20) {
       e.preventDefault();
       msg.setCustomValidity('Please add a little more detail (at least 20 characters).');
       msg.reportValidity();
-      msg.setCustomValidity('');
       return;
     }
     status.textContent = '';
   });
-  ['name', 'email', 'need', 'message'].forEach(function (id) {
-    var el = document.getElementById(id);
-    if (el) el.addEventListener('input', function () { el.setCustomValidity(''); });
-  });
+  var msg = form.querySelector('#message');
+  if (msg) msg.addEventListener('input', function () { msg.setCustomValidity(''); });
 })();
 </script>
 </body>
