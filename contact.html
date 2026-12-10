@@ -52,6 +52,8 @@
     .c-field select{cursor:pointer}
     .c-submit{grid-column:1/-1;justify-self:start;background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:14px 24px;font-size:13px;letter-spacing:.02em;cursor:pointer}
     .c-submit:hover{background:var(--ink-soft);border-color:var(--ink-soft)}
+    .c-honey{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;border:0}
+    .c-status{grid-column:1/-1;font-size:13px;color:var(--muted);min-height:18px}
     .c-next{margin-top:64px;border-top:1px solid var(--line);padding-top:36px}
     .c-next h2,.c-direct h2{font-size:clamp(26px,3.4vw,44px);font-weight:500;letter-spacing:-.035em;margin-bottom:20px}
     .c-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
@@ -102,7 +104,8 @@
 
     <h2 style="font-size:clamp(24px,3vw,40px);font-weight:500;letter-spacing:-.035em;margin-top:48px">Start a Project</h2>
     <form class="c-form" action="https://formspree.io/f/mrpqwvry" method="POST">
-      <input type="hidden" name="_subject" value="New project enquiry — pixelGrafik">
+      <input type="hidden" name="_subject" value="New project enquiry - pixelGrafik">
+      <input class="c-honey" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="c-field"><label for="name">Your Name</label><input id="name" name="name" type="text" required></div>
       <div class="c-field"><label for="email">Email Address</label><input id="email" name="email" type="email" required></div>
       <div class="c-field"><label for="company">Company / Brand Name</label><input id="company" name="company" type="text"></div>
@@ -120,6 +123,7 @@
       <div class="c-field"><label for="budget">Estimated Budget</label><input id="budget" name="budget" type="text"></div>
       <div class="c-field full"><label for="message">Tell Us About Your Project</label><textarea id="message" name="message" required></textarea></div>
       <button class="c-submit" type="submit">Send Your Enquiry ↗</button>
+      <p class="c-status" id="contact-status" role="status" aria-live="polite"></p>
     </form>
 
     <div class="c-next">
@@ -168,5 +172,35 @@
   <div class="footer-bottom"><span>Graphic design, brand identity &amp; print</span><span class="footer-legal"><a href="./copyright-disclaimer.html">Copyright Disclaimer</a><a href="./privacy-policy.html">Privacy Policy</a></span><span>© 2026 Rajeev Srivastava · pixelGrafik</span></div>
 </footer>
 <button class="to-top" id="to-top" type="button" aria-label="Back to top">↑</button>
+<script>
+(function () {
+  var form = document.querySelector('.c-form');
+  if (!form) return;
+  var started = Date.now();
+  var status = document.getElementById('contact-status');
+  form.addEventListener('submit', function (e) {
+    var honey = form.querySelector('[name="_gotcha"]');
+    if (honey && honey.value) { e.preventDefault(); return; }
+    if (Date.now() - started < 3000) {
+      e.preventDefault();
+      status.textContent = 'Please take a moment before sending your enquiry.';
+      return;
+    }
+    var msg = form.querySelector('#message');
+    if (msg && msg.value.trim().length < 20) {
+      e.preventDefault();
+      msg.setCustomValidity('Please add a little more detail (at least 20 characters).');
+      msg.reportValidity();
+      msg.setCustomValidity('');
+      return;
+    }
+    status.textContent = '';
+  });
+  ['name', 'email', 'need', 'message'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('input', function () { el.setCustomValidity(''); });
+  });
+})();
+</script>
 </body>
 </html>
