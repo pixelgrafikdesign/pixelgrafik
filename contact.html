@@ -105,7 +105,7 @@
 
     <h2 style="font-size:clamp(24px,3vw,40px);font-weight:500;letter-spacing:-.035em;margin-top:48px">Start a Project</h2>
     <p class="c-success" id="contact-success" hidden>Thank you - your enquiry has been sent. We will be in touch shortly.</p>
-    <form class="c-form" action="https://formspree.io/f/mrpqwvry" method="POST">
+    <form class="c-form" action="https://formspree.io/f/mrpqwvry" method="POST" enctype="multipart/form-data">
       <input type="hidden" name="_subject" value="New project enquiry - pixelGrafik">
       <input type="hidden" name="_next" value="https://pixelgrafikdesign.github.io/pixelgrafik/contact.html?sent=1">
       <input class="c-honey" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -125,6 +125,7 @@
       </div>
       <div class="c-field"><label for="budget">Estimated Budget</label><input id="budget" name="budget" type="text"></div>
       <div class="c-field full"><label for="message">Tell Us About Your Project</label><textarea id="message" name="message" required></textarea></div>
+      <div class="c-field full"><label for="attachment">Attach a File (optional)</label><input id="attachment" name="attachment" type="file" accept="image/*,.pdf,.doc,.docx" multiple><small style="font-size:11px;color:var(--muted)">Up to 10 files, 25 MB each. Images, PDF or Word documents.</small></div>
       <button class="c-submit" type="submit">Send Your Enquiry ↗</button>
       <p class="c-status" id="contact-status" role="status" aria-live="polite"></p>
     </form>
