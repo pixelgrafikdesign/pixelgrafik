@@ -50,7 +50,9 @@
     .c-field input,.c-field select,.c-field textarea{width:100%;padding:13px 14px;border:1px solid var(--line);background:var(--paper);font:inherit;font-size:15px;color:var(--ink)}
     .c-field textarea{min-height:150px;resize:vertical}
     .c-field select{cursor:pointer}
-    .c-submit{grid-column:1/-1;justify-self:start;background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:14px 24px;font-size:13px;letter-spacing:.02em;cursor:pointer}
+    .c-action{grid-column:1/-1;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+    .c-submit{background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:14px 24px;font-size:13px;letter-spacing:.02em;cursor:pointer}
+    .c-note{font-size:12px;color:var(--muted);max-width:54ch;line-height:1.5;margin:0}
     .c-submit:hover{background:var(--ink-soft);border-color:var(--ink-soft)}
     .c-honey{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;border:0}
     .c-status{grid-column:1/-1;font-size:13px;color:var(--muted);min-height:18px}
@@ -125,7 +127,10 @@
       </div>
       <div class="c-field"><label for="budget">Estimated Budget</label><input id="budget" name="budget" type="text"></div>
       <div class="c-field full"><label for="message">Tell Us About Your Project</label><textarea id="message" name="message" required></textarea></div>
-      <button class="c-submit" type="submit">Send Your Enquiry ↗</button>
+      <div class="c-action">
+        <button class="c-submit" type="submit">Send Your Enquiry ↗</button>
+        <p class="c-note">Note: Kindly send any relevant files, documents, images, content, or project-related information to my email address so I can review them and proceed accordingly.</p>
+      </div>
       <p class="c-status" id="contact-status" role="status" aria-live="polite"></p>
     </form>
 
