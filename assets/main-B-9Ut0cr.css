@@ -47,3 +47,5 @@
 .breadcrumb a:hover{color:var(--ink);border-color:var(--ink)}
 .breadcrumb .sep{color:var(--line-dark)}
 .breadcrumb [aria-current]{color:var(--ink)}
+
+a:hover,a:focus-visible{color:#ca4237!important}
