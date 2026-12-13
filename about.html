@@ -34,7 +34,7 @@
 <style>
     .a-hero{padding-top:clamp(60px,7vw,100px);border-top:0}.a-hero h1{font-size:clamp(36px,5.6vw,76px);font-weight:500;line-height:1.04;letter-spacing:-.05em;max-width:22ch;margin-bottom:24px}.a-hero .lead{max-width:34ch}
     .a-facts{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);margin-top:48px}.a-fact{padding:22px 0;border-bottom:1px solid var(--line)}.a-fact b{display:block;font-size:34px;font-weight:500;letter-spacing:-.04em}.a-fact span{font-size:12px;color:var(--muted)}
-    .a-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}.a-tile{background:var(--paper);padding:24px}.a-tile b{display:block;font-weight:500;margin-bottom:8px}.a-tile p{font-size:14px;line-height:1.6;color:var(--ink-soft)}
+    .a-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}.a-tile{background:var(--paper);padding:24px}.a-tile b{display:block;font-weight:500;margin-bottom:8px}.a-tile p{font-size:14px;line-height:1.6;color:var(--ink-soft)}
     .a-profiles{display:flex;flex-wrap:wrap;gap:12px 26px}.a-profiles a{font-size:14px;border-bottom:1px solid var(--ink);padding-bottom:3px}
     .a-faq{border-top:1px solid var(--line)}.a-faq details{border-bottom:1px solid var(--line)}.a-faq summary{cursor:pointer;padding:20px 0;font-size:clamp(17px,2vw,22px);font-weight:500;letter-spacing:-.02em}.a-faq p{max-width:70ch;color:var(--ink-soft);font-size:15px;line-height:1.7;padding-bottom:20px}
     @media(max-width:700px){.a-grid{grid-template-columns:1fr}.a-facts{grid-template-columns:1fr 1fr}}
@@ -187,6 +187,7 @@
     .a-role p{font-size:14px;line-height:1.6;color:var(--ink-soft)}
     @media(max-width:700px){.a-role{grid-template-columns:1fr;gap:8px}}
   </style>
+<style>.a-toolkit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}@media(max-width:700px){.a-toolkit{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <a class="sr-only" href="#main">Skip to content</a>
@@ -240,9 +241,13 @@
       <div class="section-label"><span class="num-circle">02</span><b>Background</b><span>Qualification &amp; tools</span></div>
       <div class="a-grid">
         <div class="a-tile"><b>Formal education</b><p>Bachelor of Fine Arts, Applied Arts (five-year course), passed in 1996. College of Arts &amp; Crafts, Lucknow University, Lucknow.</p></div>
-        <div class="a-tile"><b>Design software</b><p>Adobe Photoshop, Illustrator, InDesign, Premiere Pro, After Effects, DaVinci Resolve, Avid Media Composer and CorelDRAW.</p></div>
-        <div class="a-tile"><b>AI</b><p>Claude, OpenCode, Codex, Antigravity, Google AI Studio, Figma, Stitch, Google Flow.</p></div>
         <div class="a-tile"><b>Design range</b><p>Logos and identity systems, print and packaging, websites and landing pages, marketing collateral, illustration, social media graphics and video editing.</p></div>
+      </div>
+      <h3 style="font-size:clamp(18px,2vw,24px);font-weight:500;letter-spacing:-.02em;margin:44px 0 16px">Our Toolkit</h3>
+      <div class="a-toolkit">
+        <div class="a-tile"><b>Brand &amp; Print Design</b><p>Adobe Photoshop, Illustrator, InDesign and CorelDRAW for identity systems, print and packaging. Motion and video work uses Premiere Pro, After Effects, DaVinci Resolve and Avid Media Composer.</p></div>
+        <div class="a-tile"><b>UI/UX &amp; Prototyping</b><p>Figma, Stitch and Google Flow for interface design, fast prototyping and web-ready screens.</p></div>
+        <div class="a-tile"><b>AI-Assisted Creative Workflows</b><p>Claude, OpenCode, Codex, Antigravity and Google AI Studio for research, concept development and production support.</p></div>
       </div>
     </section>
 
