@@ -188,7 +188,8 @@
     @media(max-width:700px){.a-role{grid-template-columns:1fr;gap:8px}}
   </style>
 <style>.a-toolkit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}.a-toolkit p+p{margin-top:14px}@media(max-width:700px){.a-toolkit{grid-template-columns:1fr}}</style>
-<style>.a-hero-video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);margin-bottom:44px}@media(max-width:700px){.a-hero-video{aspect-ratio:4/3}}</style>
+
+<style>.a-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,64px);align-items:start}.a-hero .intro-media{width:100%;max-width:none;margin:0}@media(max-width:900px){.a-hero{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <a class="sr-only" href="#main">Skip to content</a>
@@ -225,9 +226,10 @@
   <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="./index.html">Home</a><span class="sep" aria-hidden="true">/</span></li><li><span aria-current="page">About</span></li></ol></nav>
 
     <section class="section a-hero">
-      <div class="section-label"><span class="num-circle">01</span><b>About</b><span>The designer</span></div>
-      <video class="a-hero-video" src="./videos/about-rajeev-srivastava-graphic-designer.mp4" width="1280" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Animated graphic design workspace"></video>
-      <h1>Rajeev Srivastava — Graphic Designer &amp; Video Editor</h1>
+      
+  <div class="a-hero-copy">
+    <div class="section-label"><span class="num-circle">01</span><b>About</b><span>The designer</span></div>
+<h1>Rajeev Srivastava — Graphic Designer &amp; Video Editor</h1>
       <p class="lead">Professional Graphic Designer, Video Editor and brand specialist with 25+ years of experience across logo design, brand identity, web design, illustration, marketing materials, advertising, social media branding and corporate merchandise.</p>
       <p class="body-copy" style="margin-top:28px">I am the designer behind pixelGrafik, based in Lucknow, India and working with clients worldwide. My approach is practical as well as visual: the work has to reproduce in print, survive on a phone screen and still feel like the business a year later. You deal with the person designing your project from the first conversation to the final file.</p>
       <div class="a-facts">
@@ -237,6 +239,11 @@
         <div class="a-fact"><b>India</b><span>Working with clients worldwide</span></div>
       </div>
       <div class="a-contactline"><span>25, Keshav Nagar (West), Sitapur Road, Lucknow 226021, Uttar Pradesh, India</span><span>+91 9450577499 &middot; <a href="mailto:pixelgrafik.designex@gmail.com">pixelgrafik.designex@gmail.com</a></span></div>
+  </div>
+  <div class="intro-media">
+    <video class="intro-media-video" src="./videos/about-rajeev-srivastava-graphic-designer.mp4" width="1280" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Animated graphic design workspace"></video>
+    <span class="intro-media-caption"><span>Behind the work</span><span>Design in motion <span class="link-arrow" style="color:#ca4237">↗</span></span></span>
+  </div>
     </section>
 
     <section class="section">
