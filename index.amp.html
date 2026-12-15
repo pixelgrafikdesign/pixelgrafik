@@ -158,7 +158,7 @@ a:hover,a:focus-visible{color:#ca4237}
     html{scroll-padding-top:140px}
   
 
-  </style>
+  .amp-work-carousel{margin:0}.amp-work-slide{background:var(--paper-2);padding-bottom:8px}.amp-work-cap{padding:14px 2px 6px}.amp-work-cap b{display:block;font-weight:500;font-size:15px;margin-bottom:4px}.amp-work-cap span{color:var(--muted);font-size:11px}.index-table .index-row{border-bottom:1px solid var(--line)}</style>
   <script async custom-element="amp-form" src="https://cdn.ampproject.org/v0/amp-form-0.1.js"></script>
   <script async custom-element="amp-video" src="https://cdn.ampproject.org/v0/amp-video-0.1.js"></script>
   <script async custom-element="amp-analytics" src="https://cdn.ampproject.org/v0/amp-analytics-0.1.js"></script>
@@ -182,6 +182,7 @@ a:hover,a:focus-visible{color:#ca4237}
   <script type="application/ld+json">
   { "@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{ "@type": "VideoObject", "name": "index.amp showreel", "description": "Graphic design and branding showreel from pixelGrafik.", "thumbnailUrl": "https://pixelgrafik.ai.studio/images/hero-video-poster.jpg", "contentUrl": "https://pixelgrafik.ai.studio/videos/hero-reel-hq.mp4", "embedUrl": "https://pixelgrafik.ai.studio/videos/hero-reel-hq.mp4", "uploadDate": "2026-12-14" },{ "@type": "VideoObject", "name": "index.amp showreel", "description": "Graphic design and branding showreel from pixelGrafik.", "thumbnailUrl": "https://pixelgrafik.ai.studio/images/ronin.webp", "contentUrl": "https://pixelgrafik.ai.studio/videos/showreel.mp4", "embedUrl": "https://pixelgrafik.ai.studio/videos/showreel.mp4", "uploadDate": "2026-12-14" }] }
   </script>
+  <script async custom-element="amp-carousel" src="https://cdn.ampproject.org/v0/amp-carousel-0.2.js"></script>
 </head>
 <body>
 <a class="sr-only" href="#main">Skip to content</a>
@@ -308,25 +309,18 @@ a:hover,a:focus-visible{color:#ca4237}
       <p class="lead" style="font-size:clamp(20px,2.4vw,30px);">Nine projects that show the range.</p>
       <div class="filters"><span>All 9</span><span>Brand 5</span><span>Print 2</span><span>Digital 2</span></div>
     </div>
-    <div class="work-scroller">
-      <div class="work-grid" id="work-track">
-        <button class="project" type="button"><div class="project-visual"><amp-img src="./images/ronin.webp" width="1200" height="900" alt="RONIN brand collateral design" layout="responsive"></amp-img><span class="project-name">RONIN</span></div><div class="project-meta"><span>01 — Brand collateral</span><span>BRAND</span></div></button>
-        <button class="project" type="button"><div class="project-visual"><amp-img src="./images/banyan.webp" width="176" height="32" alt="Banyan Interiors brand identity" layout="responsive"></amp-img><span class="project-name">Banyan Interiors</span></div><div class="project-meta"><span>02 — Interior brand identity</span><span>BRAND</span></div></button>
-        <button class="project" type="button"><div class="project-visual"><amp-img src="./images/alexasleep.webp" width="176" height="32" alt="Audiatur et altera pars editorial" layout="responsive"></amp-img><span class="project-name">Audiatur et altera pars</span></div><div class="project-meta"><span>03 — Editorial</span><span>PRINT</span></div></button>
-        <button class="project" type="button"><div class="project-visual"><amp-img src="./images/pipefuser.webp" width="1600" height="900" alt="Pipefuser digital design" layout="responsive"></amp-img><span class="project-name">Pipefuser</span></div><div class="project-meta"><span>04 — Digital design</span><span>DIGITAL</span></div></button>
-        <button class="project" type="button"><div class="project-visual"><amp-img src="./images/natturbos.webp" width="1920" height="1478" alt="NAT-TURBOS graphic design" layout="responsive"></amp-img><span class="project-name">NAT-TURBOS</span></div><div class="project-meta"><span>05 — Automotive graphics</span><span>BRAND</span></div></button>
-        <button class="project" type="button"><div class="project-visual"><amp-img src="./images/barbara.webp" width="1200" height="799" alt="Barbara Wheeler Photography identity" layout="responsive"></amp-img><span class="project-name">Barbara Wheeler</span></div><div class="project-meta"><span>06 — Photography identity</span><span>DIGITAL</span></div></button>
-        <button class="project" type="button"><div class="project-visual"><amp-img src="./images/bombchica.webp" width="1920" height="1638" alt="BombChicaEats food branding" layout="responsive"></amp-img><span class="project-name">BombChicaEats</span></div><div class="project-meta"><span>07 — Food branding</span><span>PRINT</span></div></button>
-        <button class="project" type="button"><div class="project-visual"><amp-img src="./images/CoastalChic.webp" width="3549" height="2752" alt="Coastal Chic fashion brand design" layout="responsive"></amp-img><span class="project-name">Coastal Chic</span></div><div class="project-meta"><span>08 — Fashion brand</span><span>BRAND</span></div></button>
-        <button class="project" type="button"><div class="project-visual"><amp-img src="./images/Alpha-Omega-Peptide.webp" width="1672" height="941" alt="Alpha-Omega-Peptide supplement branding" layout="responsive"></amp-img><span class="project-name">Alpha-Omega-Peptide</span></div><div class="project-meta"><span>09 — Supplement branding</span><span>BRAND</span></div></button>
-      </div>
-      <div class="work-controls">
-        <button class="work-arrow" id="work-prev" type="button" aria-label="Previous projects">←</button>
-        <span class="work-progress" id="work-progress">01 / 09</span>
-        <button class="work-arrow" id="work-next" type="button" aria-label="Next projects">→</button>
-      </div>
-    </div>
-    <div class="work-more"><a href="#index">See all (53) ↓</a></div>
+    <amp-carousel class="amp-work-carousel" type="slides" layout="responsive" width="1200" height="900" controls loop>
+    <div class="amp-work-slide"><amp-img src="./images/ronin.webp" width="1200" height="900" layout="responsive" alt="RONIN brand collateral design"></amp-img><div class="amp-work-cap"><b>RONIN</b><span>01 - Brand collateral &middot; BRAND</span></div></div>
+    <div class="amp-work-slide"><amp-img src="./images/banyan.webp" width="176" height="32" layout="responsive" alt="Banyan Interiors brand identity"></amp-img><div class="amp-work-cap"><b>Banyan Interiors</b><span>02 - Interior brand identity &middot; BRAND</span></div></div>
+    <div class="amp-work-slide"><amp-img src="./images/alexasleep.webp" width="176" height="32" layout="responsive" alt="Audiatur et altera pars editorial"></amp-img><div class="amp-work-cap"><b>Audiatur et altera pars</b><span>03 - Editorial &middot; PRINT</span></div></div>
+    <div class="amp-work-slide"><amp-img src="./images/pipefuser.webp" width="1600" height="900" layout="responsive" alt="Pipefuser digital design"></amp-img><div class="amp-work-cap"><b>Pipefuser</b><span>04 - Digital design &middot; DIGITAL</span></div></div>
+    <div class="amp-work-slide"><amp-img src="./images/natturbos.webp" width="1920" height="1478" layout="responsive" alt="NAT-TURBOS graphic design"></amp-img><div class="amp-work-cap"><b>NAT-TURBOS</b><span>05 - Automotive graphics &middot; BRAND</span></div></div>
+    <div class="amp-work-slide"><amp-img src="./images/barbara.webp" width="1200" height="799" layout="responsive" alt="Barbara Wheeler Photography identity"></amp-img><div class="amp-work-cap"><b>Barbara Wheeler</b><span>06 - Photography identity &middot; DIGITAL</span></div></div>
+    <div class="amp-work-slide"><amp-img src="./images/bombchica.webp" width="1920" height="1638" layout="responsive" alt="BombChicaEats food branding"></amp-img><div class="amp-work-cap"><b>BombChicaEats</b><span>07 - Food branding &middot; PRINT</span></div></div>
+    <div class="amp-work-slide"><amp-img src="./images/CoastalChic.webp" width="3549" height="2752" layout="responsive" alt="Coastal Chic fashion brand design"></amp-img><div class="amp-work-cap"><b>Coastal Chic</b><span>08 - Fashion brand &middot; BRAND</span></div></div>
+    <div class="amp-work-slide"><amp-img src="./images/Alpha-Omega-Peptide.webp" width="1672" height="941" layout="responsive" alt="Alpha-Omega-Peptide supplement branding"></amp-img><div class="amp-work-cap"><b>Alpha-Omega-Peptide</b><span>09 - Supplement branding &middot; BRAND</span></div></div>
+
+    </amp-carousel>
   </section>
 
   <!-- Website design -->
@@ -350,21 +344,63 @@ a:hover,a:focus-visible{color:#ca4237}
   <!-- Full index -->
   <section class="section" id="index">
     <div class="section-label"><b class="num-circle">53</b> Full index</div>
-    <p class="body-copy" style="margin-bottom:36px;">Every project on the roster. Hover a row to preview the work.</p>
+    <p class="body-copy" style="margin-bottom:36px;">Every project on the roster, ready to explore.</p>
     <div class="index-table" id="index-table">
-      <div class="index-row" data-img="images/ronin.webp"><span class="idx-num">01</span><span>Ronin</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
-      <div class="index-row" data-img="images/ascencious.webp"><span class="idx-num">02</span><span>AscenciousApp</span><span class="idx-type">App design</span><span class="idx-site">2026</span></div>
-      <div class="index-row" data-img="images/alexasleep.webp"><span class="idx-num">03</span><span>Audiatur et altera pars</span><span class="idx-type">Editorial</span><span class="idx-site">2026</span></div>
-      <div class="index-row" data-img="images/banyan.webp"><span class="idx-num">04</span><span>Banyan Interiors</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
-      <div class="index-row" data-img="images/web-bw-home.webp"><span class="idx-num">05</span><span>BoardWalk Realty</span><span class="idx-type">Digital design</span><span class="idx-site">2025</span></div>
-      <div class="index-row" data-img="images/buildbedshop.webp"><span class="idx-num">06</span><span>BuildBedShop</span><span class="idx-type">E-commerce design</span><span class="idx-site">2026</span></div>
-      <div class="index-row" data-img="images/CoastalChic.webp"><span class="idx-num">07</span><span>Coastal Chic Swim</span><span class="idx-type">Fashion brand</span><span class="idx-site">2026</span></div>
-      <div class="index-row" data-img="images/dealdocket.webp"><span class="idx-num">08</span><span>Deal Docket</span><span class="idx-type">Ad design</span><span class="idx-site">2026</span></div>
-      <div class="index-row" data-img="images/highlandsranch.webp"><span class="idx-num">09</span><span>Highlands Ranch Massage</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
-      <div class="index-row" data-img="images/hotcakes.webp"><span class="idx-num">10</span><span>Hot Cakes</span><span class="idx-type">Food branding</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">01</span><span>Ronin</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">02</span><span>AscenciousApp</span><span class="idx-type">App design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">03</span><span>Audiatur et altera pars</span><span class="idx-type">Editorial</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">04</span><span>Banyan Interiors</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">05</span><span>BoardWalk Realty</span><span class="idx-type">Digital design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">06</span><span>BuildBedShop</span><span class="idx-type">E-commerce design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">07</span><span>Coastal Chic Swim</span><span class="idx-type">Fashion brand</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">08</span><span>Deal Docket</span><span class="idx-type">Ad design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">09</span><span>Highlands Ranch Massage</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">10</span><span>Hot Cakes</span><span class="idx-type">Food branding</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">11</span><span>Jameson</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">12</span><span>Layla</span><span class="idx-type">Product design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">13</span><span>MileHigh</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">14</span><span>Orleans Grapevine</span><span class="idx-type">Print design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">15</span><span>Pipefuser</span><span class="idx-type">Digital design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">16</span><span>PP_M</span><span class="idx-type">Logo design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">17</span><span>RONIN</span><span class="idx-type">Brand collateral</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">18</span><span>RV-PArts</span><span class="idx-type">Digital design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">19</span><span>Spoologic</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">20</span><span>SuaveSkinStudio</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">21</span><span>Supplement Websites</span><span class="idx-type">E-commerce design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">22</span><span>TriMark</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">23</span><span>Vitalynx</span><span class="idx-type">Brand identity</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">24</span><span>WEDA</span><span class="idx-type">Digital design</span><span class="idx-site">2026</span></div>
+      <div class="index-row"><span class="idx-num">25</span><span>AAI Clinics</span><span class="idx-type">Healthcare brand</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">26</span><span>Adoption Professionals</span><span class="idx-type">Brand identity</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">27</span><span>Advance Traffic School</span><span class="idx-type">Digital design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">28</span><span>AVI-LIMO</span><span class="idx-type">Brand identity</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">29</span><span>AliBrown</span><span class="idx-type">Print design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">30</span><span>Anytime Locksmith</span><span class="idx-type">Ad design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">31</span><span>API-Tech</span><span class="idx-type">Brand identity</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">32</span><span>ApplianceMedic</span><span class="idx-type">Digital design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">33</span><span>Ascencious Wellness</span><span class="idx-type">App design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">34</span><span>Barbara Wheeler Photography</span><span class="idx-type">Photography identity</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">35</span><span>BombChicaEats</span><span class="idx-type">Food branding</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">36</span><span>BrandyGold</span><span class="idx-type">Logo design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">37</span><span>Certified Jewelry Buyers</span><span class="idx-type">Brand identity</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">38</span><span>Chabi Enterprise</span><span class="idx-type">Print design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">39</span><span>ELI&amp;ELM</span><span class="idx-type">Product design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">40</span><span>ElevateReachMC</span><span class="idx-type">Digital design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">41</span><span>Flipping Houses</span><span class="idx-type">Brand identity</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">42</span><span>HH The Bloody Truth</span><span class="idx-type">Video &amp; print</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">43</span><span>Johnson Solutions</span><span class="idx-type">Brand identity</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">44</span><span>Klaviyo</span><span class="idx-type">Email design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">45</span><span>LukeKushsPainting</span><span class="idx-type">Brand identity</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">46</span><span>MyFavoritePrayers</span><span class="idx-type">Print design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">47</span><span>NAT-TURBOS</span><span class="idx-type">Automotive graphics</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">48</span><span>PAS-Air</span><span class="idx-type">Digital design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">49</span><span>Perfect Pools</span><span class="idx-type">Brand identity</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">50</span><span>Pickleball Adviser</span><span class="idx-type">Editorial design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">51</span><span>PlaceDiverter</span><span class="idx-type">Product design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">52</span><span>Prosource-Diesel</span><span class="idx-type">Digital design</span><span class="idx-site">2025</span></div>
+      <div class="index-row"><span class="idx-num">53</span><span>Rappanna Clothing Co</span><span class="idx-type">Apparel brand</span><span class="idx-site">2025</span></div>
     </div>
-    <p id="index-status" style="font-size:12px;color:var(--muted);margin-top:20px;">Showing 10 of 53</p>
-    <button class="load-more" id="load-more">Load more (43) ↓</button>
+    
   </section>
 
   <!-- About -->
