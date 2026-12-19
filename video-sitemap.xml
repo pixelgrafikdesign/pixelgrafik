@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://pixelgrafik.ai.studio/index.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafik.ai.studio/images/hero-video-poster.jpg</video:thumbnail_loc>
+      <video:title>Professional Graphic Designer hero reel</video:title>
+      <video:description>Animated hero reel of graphic design and branding work.</video:description>
+      <video:content_loc>https://pixelgrafik.ai.studio/videos/hero-reel-hq.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafik.ai.studio/index.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/watch-showreel.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafik.ai.studio/images/ronin.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik Design Showreel</video:title>
+      <video:description>Branding, print and digital design showreel.</video:description>
+      <video:content_loc>https://pixelgrafik.ai.studio/videos/showreel.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafik.ai.studio/watch-showreel.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/about.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafik.ai.studio/work-hero.jpg</video:thumbnail_loc>
+      <video:title>About Rajeev Srivastava - design workspace</video:title>
+      <video:description>Animated workspace showing graphic design work.</video:description>
+      <video:content_loc>https://pixelgrafik.ai.studio/videos/about-rajeev-srivastava-graphic-designer.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafik.ai.studio/about.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/faqs.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafik.ai.studio/website-design-hero.jpg</video:thumbnail_loc>
+      <video:title>pixelGrafik services showreel</video:title>
+      <video:description>Short animation of graphic design services.</video:description>
+      <video:content_loc>https://pixelgrafik.ai.studio/videos/faqs-pixelgrafik-graphic-design-services.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafik.ai.studio/faqs.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/testimonials.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafik.ai.studio/logo-portfolio-hero.jpg</video:thumbnail_loc>
+      <video:title>pixelGrafik client work showreel</video:title>
+      <video:description>Branding and design work from client testimonials.</video:description>
+      <video:content_loc>https://pixelgrafik.ai.studio/videos/testimonials-pixelgrafik-client-reviews-showreel.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafik.ai.studio/testimonials.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/watch-logo-animation.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafik.ai.studio/images/webp/graphic-design-usa.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik Logo Animation</video:title>
+      <video:description>Brand logo animation for the pixelGrafik studio.</video:description>
+      <video:content_loc>https://pixelgrafik.ai.studio/videos/logo-animation-final.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafik.ai.studio/watch-logo-animation.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/graphic-design-usa.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafik.ai.studio/images/webp/graphic-design-usa.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik logo animation - USA</video:title>
+      <video:description>Animated pixelGrafik logo for US clients.</video:description>
+      <video:content_loc>https://pixelgrafik.ai.studio/videos/logo-animation-final.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafik.ai.studio/graphic-design-usa.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/graphic-design-uk.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafik.ai.studio/images/webp/graphic-design-uk.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik logo animation - UK</video:title>
+      <video:description>Animated pixelGrafik logo for UK clients.</video:description>
+      <video:content_loc>https://pixelgrafik.ai.studio/videos/logo-animation-final.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafik.ai.studio/graphic-design-uk.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/graphic-design-australia.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafik.ai.studio/images/webp/graphic-design-australia.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik logo animation - Australia</video:title>
+      <video:description>Animated pixelGrafik logo for Australian clients.</video:description>
+      <video:content_loc>https://pixelgrafik.ai.studio/videos/logo-animation-final.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafik.ai.studio/graphic-design-australia.html</video:player_loc>
+    </video:video>
+  </url>
+</urlset>

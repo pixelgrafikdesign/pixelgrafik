@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://pixelgrafikdesign.github.io/pixelgrafik/index.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafikdesign.github.io/pixelgrafik/images/hero-video-poster.jpg</video:thumbnail_loc>
+      <video:title>Professional Graphic Designer hero reel</video:title>
+      <video:description>Animated hero reel of graphic design and branding work.</video:description>
+      <video:content_loc>https://pixelgrafikdesign.github.io/pixelgrafik/videos/hero-reel-hq.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafikdesign.github.io/pixelgrafik/index.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafikdesign.github.io/pixelgrafik/watch-showreel.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafikdesign.github.io/pixelgrafik/images/ronin.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik Design Showreel</video:title>
+      <video:description>Branding, print and digital design showreel.</video:description>
+      <video:content_loc>https://pixelgrafikdesign.github.io/pixelgrafik/videos/showreel.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafikdesign.github.io/pixelgrafik/watch-showreel.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafikdesign.github.io/pixelgrafik/about.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafikdesign.github.io/pixelgrafik/work-hero.jpg</video:thumbnail_loc>
+      <video:title>About Rajeev Srivastava - design workspace</video:title>
+      <video:description>Animated workspace showing graphic design work.</video:description>
+      <video:content_loc>https://pixelgrafikdesign.github.io/pixelgrafik/videos/about-rajeev-srivastava-graphic-designer.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafikdesign.github.io/pixelgrafik/about.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafikdesign.github.io/pixelgrafik/faqs.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafikdesign.github.io/pixelgrafik/website-design-hero.jpg</video:thumbnail_loc>
+      <video:title>pixelGrafik services showreel</video:title>
+      <video:description>Short animation of graphic design services.</video:description>
+      <video:content_loc>https://pixelgrafikdesign.github.io/pixelgrafik/videos/faqs-pixelgrafik-graphic-design-services.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafikdesign.github.io/pixelgrafik/faqs.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafikdesign.github.io/pixelgrafik/testimonials.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafikdesign.github.io/pixelgrafik/logo-portfolio-hero.jpg</video:thumbnail_loc>
+      <video:title>pixelGrafik client work showreel</video:title>
+      <video:description>Branding and design work from client testimonials.</video:description>
+      <video:content_loc>https://pixelgrafikdesign.github.io/pixelgrafik/videos/testimonials-pixelgrafik-client-reviews-showreel.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafikdesign.github.io/pixelgrafik/testimonials.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafikdesign.github.io/pixelgrafik/watch-logo-animation.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafikdesign.github.io/pixelgrafik/images/webp/graphic-design-usa.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik Logo Animation</video:title>
+      <video:description>Brand logo animation for the pixelGrafik studio.</video:description>
+      <video:content_loc>https://pixelgrafikdesign.github.io/pixelgrafik/videos/logo-animation-final.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafikdesign.github.io/pixelgrafik/watch-logo-animation.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafikdesign.github.io/pixelgrafik/graphic-design-usa.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafikdesign.github.io/pixelgrafik/images/webp/graphic-design-usa.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik logo animation - USA</video:title>
+      <video:description>Animated pixelGrafik logo for US clients.</video:description>
+      <video:content_loc>https://pixelgrafikdesign.github.io/pixelgrafik/videos/logo-animation-final.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafikdesign.github.io/pixelgrafik/graphic-design-usa.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafikdesign.github.io/pixelgrafik/graphic-design-uk.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafikdesign.github.io/pixelgrafik/images/webp/graphic-design-uk.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik logo animation - UK</video:title>
+      <video:description>Animated pixelGrafik logo for UK clients.</video:description>
+      <video:content_loc>https://pixelgrafikdesign.github.io/pixelgrafik/videos/logo-animation-final.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafikdesign.github.io/pixelgrafik/graphic-design-uk.html</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://pixelgrafikdesign.github.io/pixelgrafik/graphic-design-australia.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://pixelgrafikdesign.github.io/pixelgrafik/images/webp/graphic-design-australia.webp</video:thumbnail_loc>
+      <video:title>pixelGrafik logo animation - Australia</video:title>
+      <video:description>Animated pixelGrafik logo for Australian clients.</video:description>
+      <video:content_loc>https://pixelgrafikdesign.github.io/pixelgrafik/videos/logo-animation-final.mp4</video:content_loc>
+      <video:player_loc>https://pixelgrafikdesign.github.io/pixelgrafik/graphic-design-australia.html</video:player_loc>
+    </video:video>
+  </url>
+</urlset>
