@@ -228,5 +228,16 @@
   formspree('initForm', { formElement: '#contact-form', formId: 'mrpqwvry' });
 </script>
 <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+<script>
+  (function(){
+    var v = new URLSearchParams(location.search).get('need');
+    if (!v) return;
+    var s = document.getElementById('need');
+    if (!s) return;
+    for (var i = 0; i < s.options.length; i++) {
+      if (s.options[i].text === v || s.options[i].value === v) { s.selectedIndex = i; break; }
+    }
+  })();
+</script>
 </body>
 </html>
