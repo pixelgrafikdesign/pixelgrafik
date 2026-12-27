@@ -93,7 +93,16 @@
     gtag('js', new Date());
     gtag('config', 'G-GTKJ12NZV4');
   </script>
-  </head>
+  <style>
+.b-share{position:relative;margin-top:12px}
+.b-share-toggle{font:inherit;font-size:11px;letter-spacing:.04em;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--line);padding:0 0 2px;cursor:pointer}
+.b-share-toggle:hover{color:#ca4237;border-color:#ca4237}
+.b-share-menu{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.b-share-menu[hidden]{display:none}
+.b-share-menu a,.b-share-menu button{font:inherit;font-size:11px;line-height:1;color:var(--ink);border:1px solid var(--line);background:var(--paper);padding:6px 9px;text-decoration:none;cursor:pointer}
+.b-share-menu a:hover,.b-share-menu button:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+</style>
+</head>
 <body>
 <a class="sr-only" href="#main">Skip to content</a>
 
@@ -132,7 +141,7 @@
     <header class="b-post-head">
       <div class="section-label"><span class="num-circle">01</span><b>Print$24 min read</span></div>
       <h1>Files that match the press and paper</h1>
-      <p class="b-byline">Rajeev Srivastava · pixelGrafik · 18 Dec 2026</p>
+      <p class="b-byline">Rajeev Srivastava · pixelGrafik · 18 Dec 2026</p><div class="b-share" style="margin:16px 0 24px"><div class="b-share-menu"><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fpixelgrafik.ai.studio%2Fblog-post-08.html&text=Files%20that%20match%20the%20press%20and%20paper%20%E2%80%94%20pixelGrafik" target="_blank" rel="noopener noreferrer" aria-label="Share Files that match the press and paper on X">X</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpixelgrafik.ai.studio%2Fblog-post-08.html" target="_blank" rel="noopener noreferrer" aria-label="Share Files that match the press and paper on LinkedIn">LinkedIn</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpixelgrafik.ai.studio%2Fblog-post-08.html" target="_blank" rel="noopener noreferrer" aria-label="Share Files that match the press and paper on Facebook">Facebook</a><a href="https://www.reddit.com/submit?url=https%3A%2F%2Fpixelgrafik.ai.studio%2Fblog-post-08.html&title=Files%20that%20match%20the%20press%20and%20paper" target="_blank" rel="noopener noreferrer" aria-label="Share Files that match the press and paper on Reddit">Reddit</a><button type="button" class="b-copy" data-url="https%3A%2F%2Fpixelgrafik.ai.studio%2Fblog-post-08.html">Copy link</button><button type="button" class="b-native" data-title="Files%20that%20match%20the%20press%20and%20paper" data-url="https%3A%2F%2Fpixelgrafik.ai.studio%2Fblog-post-08.html" hidden>More</button></div></div>
       <div class="b-post-image"><img src="./images/print-details-that-matter.webp" width="1600" height="914" alt="Files that match the press and paper"></div>
     </header>
 
@@ -191,5 +200,35 @@
 </footer>
 
 <button class="to-top" id="to-top" type="button" aria-label="Back to top">↑</button>
-</body>
+<script>
+(function(){
+  function bind(scope){
+    scope.querySelectorAll('.b-share-toggle').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var menu=btn.nextElementSibling,open=menu.hasAttribute('hidden');
+        scope.querySelectorAll('.b-share-menu').forEach(function(m){m.setAttribute('hidden','');});
+        if(open){menu.removeAttribute('hidden');btn.setAttribute('aria-expanded','true');}
+        else{btn.setAttribute('aria-expanded','false');}
+      });
+    });
+    scope.querySelectorAll('.b-copy').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var url=decodeURIComponent(btn.getAttribute('data-url'));
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){btn.textContent='Copied';setTimeout(function(){btn.textContent='Copy link';},1800);});
+        }else{window.prompt('Copy this link:',url);}
+      });
+    });
+    var canShare=!!navigator.share;
+    scope.querySelectorAll('.b-native').forEach(function(btn){
+      if(canShare)btn.removeAttribute('hidden');
+      btn.addEventListener('click',function(){
+        if(!navigator.share)return;
+        navigator.share({title:decodeURIComponent(btn.dataset.title),url:decodeURIComponent(btn.dataset.url)}).catch(function(){});
+      });
+    });
+  }
+  bind(document);
+})();
+</script></body>
 </html>
