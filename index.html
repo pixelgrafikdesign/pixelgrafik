@@ -320,7 +320,7 @@
       <div class="index-row" data-img="images/idx-rappanna-clothing-co.webp" hidden><span class="idx-num">34</span><span>Rappanna Clothing Co</span><span class="idx-type">Apparel brand</span><span class="idx-site">2025</span></div>
       </div>
     <p id="index-status" style="font-size:12px;color:var(--muted);margin-top:20px;">Showing 10 of 34</p>
-      <button class="load-more" id="load-more">Show more (24) <span class="link-arrow" style="color:#ca4237">↗</span></button>
+      <button class="load-more" id="index-show-more">Show more (24) <span class="link-arrow" style="color:#ca4237">↗</span></button>
     
   </section>
 
@@ -625,7 +625,7 @@
 <button class="to-top" id="to-top" type="button" aria-label="Back to top">↑</button>
 <script>
 (function(){
-  var btn=document.getElementById('load-more'),status=document.getElementById('index-status');
+  var btn=document.getElementById('index-show-more'),status=document.getElementById('index-status');
   if(!btn||!status)return;
   btn.addEventListener('click',function(){
     document.querySelectorAll('.index-row[hidden]').forEach(function(r){r.removeAttribute('hidden');});
