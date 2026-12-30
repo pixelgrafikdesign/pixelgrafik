@@ -44,19 +44,7 @@
     .w-hero .intro-media-caption{color:var(--ink);text-shadow:none;background:rgba(241,241,239,.92);font-size:11px;letter-spacing:.04em}
     @media(max-width:1100px){.w-hero{grid-template-columns:1fr;min-height:auto;gap:48px}}
   </style>
-  <style>
-    #logo .w-visual{display:flex;align-items:center;justify-content:center;background:#fff;border-color:#e4e4e2}
-    #logo .logo-open{display:flex;align-items:center;justify-content:center;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
-    #logo .w-visual img{width:75%;height:75%;object-fit:contain;margin:0}
-    #logo .w-card:hover .w-visual img,#logo .logo-open:focus-visible .w-visual img{transform:scale(1.05)}
-    .lightbox{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:40px;background:rgba(13,13,15,.92)}
-    .lightbox.open{display:flex}
-    .lightbox figure{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:min(94vw,1200px);max-height:90vh}
-    .lightbox img{max-width:100%;max-height:78vh;object-fit:contain;background:#fff;padding:18px}
-    .lightbox figcaption{color:#fff;font-size:13px;letter-spacing:.02em;text-align:center}
-    .lightbox-close{position:absolute;top:20px;right:26px;width:44px;height:44px;color:#fff;font-size:32px;line-height:1;border:1px solid rgba(255,255,255,.5);border-radius:50%}
-    .lightbox-close:hover{background:rgba(255,255,255,.15)}
-  </style>
+  
 <style>.section-label h2{font:inherit;font-weight:500;color:var(--ink);letter-spacing:0}</style>
 <style>.cs-links{display:flex;flex-wrap:wrap;gap:12px 28px}.cs-links a{font-size:14px;border-bottom:1px solid var(--ink);padding-bottom:3px}.cs-links a:hover{color:var(--muted);border-color:var(--muted)}</style>
   <script type="application/ld+json">
@@ -103,7 +91,8 @@
 <meta property="og:image:width" content="489" />
 <meta property="og:image:height" content="490" />
 <meta property="og:image:alt" content="Visual Notes App Logo" />
-<meta name="twitter:image:alt" content="Visual Notes App Logo" /></head><body>
+<meta name="twitter:image:alt" content="Visual Notes App Logo" /><style>.brief h3{font-size:21px;font-weight:500;letter-spacing:-.02em;margin:34px 0 10px}.brief p,.brief ul{margin:0 0 14px;line-height:1.7}.brief ul{padding-left:22px}.brief b{font-weight:500}</style>
+</head><body>
 <a class="sr-only" href="#main">Skip to content</a>
 
 <header class="site-header">
@@ -140,22 +129,116 @@
     <div class="w-hero-copy">
       <div class="section-label"><span class="num-circle">01</span><b>Project</b><span>App identity · 2026</span></div>
       <h1 class="w-hero-title">Visual Notes App Logo</h1>
-      <p class="body-copy">Visual Notes App Logo · App identity · 2026.</p>
+      <p class="body-copy">Brand identity and creative direction for Visual Notes, a modern digital software platform built around an abstract eye-inspired symbol.</p>
       <div class="inline-links"><a href="./contact.html">Start a project <span class="link-arrow" style="color:#ca4237">↗</span></a><a href="./work.html#visual-notes-app-logo">Back to portfolio <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
     </div>
-    <div class="w-visual" style="border:1px solid var(--line);background:var(--paper-2)"><img src="./images/logo-visual-notes.png" width="489" height="490" alt="Visual Notes App Logo" style="width:100%;height:auto;display:block"></div>
+    <div class="w-visual" style="border:1px solid var(--line);background:var(--paper-2)"><img src="./images/visual-notes-hero.webp" width="1200" height="761" alt="Visual Notes app logo" style="width:100%;height:auto;display:block"></div>
+  </section>
+  <section class="section work" id="work">
+    <div class="section-label"><b class="num-circle">02</b> Selected work</div>
+    <div class="work-head"><p class="lead" style="font-size:clamp(20px,2.4vw,30px);">Visual Notes brand presentation slides.</p><div class="filters"><span>All 3</span><span>Brand identity</span></div></div>
+    <div class="work-scroller">
+      <div class="work-grid" id="work-track">
+          <button class="project" type="button"><div class="project-visual"><img src="./images/visual-notes-slide1.webp" width="1200" height="900" alt="Visual Notes - Visual identity abstract shapes slide" loading="lazy"><span class="project-name">Slide 01</span></div><div class="project-meta"><span>01 - Brand presentation</span><span>VISUAL NOTES</span></div></button>
+          <button class="project" type="button"><div class="project-visual"><img src="./images/visual-notes-slide2.webp" width="1200" height="900" alt="Visual Notes - Website and SaaS landing page mockup" loading="lazy"><span class="project-name">Slide 02</span></div><div class="project-meta"><span>02 - Brand presentation</span><span>VISUAL NOTES</span></div></button>
+          <button class="project" type="button"><div class="project-visual"><img src="./images/visual-notes-slide3.webp" width="1200" height="900" alt="Visual Notes - Desktop and mobile web application presentation" loading="lazy"><span class="project-name">Slide 03</span></div><div class="project-meta"><span>03 - Brand presentation</span><span>VISUAL NOTES</span></div></button>
+      </div>
+      <div class="work-controls">
+        <button class="work-arrow" id="work-prev" type="button" aria-label="Previous projects">&#8592;</button>
+        <span class="work-progress" id="work-progress">01 / 03</span>
+        <button class="work-arrow" id="work-next" type="button" aria-label="Next projects">&#8594;</button>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="creative-brief">
+    <div class="section-label"><span class="num-circle">03</span><h2>Visual Notes – Brand &amp; Creative Brief</h2></div>
+    <div class="brief">
+<p># Visual Notes – Brand &amp; Creative Brief</p>
+<h3>1. Project Overview</h3>
+<p><b>Brand Name:</b> Visual Notes</p>
+<p><b>Business Type:</b> Online Software Application (SaaS)</p>
+<p>Visual Notes is a modern digital software brand focused on making information more visual, engaging, and easier to understand. The brand identity should communicate creativity, simplicity, clarity, and smart digital functionality.</p>
+<p>The visual identity is built around a distinctive abstract eye-inspired symbol, representing observation, visual thinking, ideas, and creativity.</p>
+<h3>2. Brand Concept &amp; Logo Rationale</h3>
+<p>The logo combines a bold, flowing white eye-like symbol with an orange curved element.</p>
+<ul>
+<li><b>Eye-inspired symbol:</b> Represents vision, observation, awareness, and visual communication.</li>
+<li><b>White central element:</b> Suggests clarity, simplicity, and focus.</li>
+<li><b>Orange curved shape:</b> Represents creativity, imagination, energy, and forward thinking.</li>
+<li><b>Dark charcoal background:</b> Creates a sophisticated, modern, technology-oriented appearance.</li>
+</ul>
+<p>The overall mark is minimal, memorable, and suitable for a digital software platform, website, mobile application, and social media presence.</p>
+<h3>3. Brand Personality</h3>
+<ul>
+<li>Modern and innovative</li>
+<li>Creative and intelligent</li>
+<li>Simple and user-friendly</li>
+<li>Professional and trustworthy</li>
+<li>Dynamic and forward-thinking</li>
+</ul>
+<h3>4. Target Audience</h3>
+<ul>
+<li>Professionals and business owners</li>
+<li>Students and educators</li>
+<li>Creative thinkers and designers</li>
+<li>Researchers and content creators</li>
+<li>Teams looking for visual productivity solutions</li>
+</ul>
+<h3>5. Brand Communication</h3>
+<p><b>Suggested Brand Tagline:</b></p>
+<p>&ldquo;See Ideas. Capture Thoughts. Create Visually.&rdquo;</p>
+<p>The communication style should be clear, engaging, approachable, and technology-driven. Marketing materials should highlight simplicity, productivity, creativity, and the value of visual thinking.</p>
+<h3>6. Visual Direction</h3>
+<p>The brand should maintain a clean, contemporary digital aesthetic.</p>
+<ul>
+<li>Bold typography with excellent readability.</li>
+<li>Minimal layouts with generous whitespace.</li>
+<li>Strong contrast between dark and light backgrounds.</li>
+<li>Orange accents for important elements and calls to action.</li>
+<li>Abstract shapes, visual diagrams, and creative illustrations.</li>
+<li>Consistent iconography across digital platforms.</li>
+</ul>
+<h3>7. Creative Deliverables</h3>
+<ul>
+<li>Brand colour palette and typography guidelines</li>
+<li>Website and web application visual identity</li>
+<li>Social media branding and promotional graphics</li>
+<li>Digital advertising creatives</li>
+<li>App icon and favicon variations</li>
+<li>Promotional banners and marketing materials</li>
+<li>Brand identity usage guidelines"</li>
+</ul>
+    </div>
+  </section>
+  <section class="section" id="colour-palette">
+    <div class="section-label"><span class="num-circle">04</span><h2>2. Brand Colour Palette</h2></div>
+    <p class="body-copy">The following palette is based on the uploaded logo, with supporting colours for digital advertising and marketing.</p>
+    <div class="s-card" style="margin-top:24px">
+      <b>Primary brand colours</b>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0 28px">
+        <div><div style="height:64px;background:#333333;border:1px solid var(--line)"></div><p style="margin-top:8px;font-weight:500">Charcoal</p><p style="font-size:12px;color:var(--muted)">#333333</p><p style="font-size:12px;color:var(--muted)">Primary background</p></div>
+        <div><div style="height:64px;background:#FFFFFF;border:1px solid var(--line)"></div><p style="margin-top:8px;font-weight:500">White</p><p style="font-size:12px;color:var(--muted)">#FFFFFF</p><p style="font-size:12px;color:var(--muted)">Clarity &amp; contrast</p></div>
+        <div><div style="height:64px;background:#FF7412;border:1px solid var(--line)"></div><p style="margin-top:8px;font-weight:500">Vibrant Orange</p><p style="font-size:12px;color:var(--muted)">#FF7412</p><p style="font-size:12px;color:var(--muted)">Brand accent</p></div>
+      </div>
+      <b>Supporting colours</b>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px">
+        <div><div style="height:64px;background:#FFC928;border:1px solid var(--line)"></div><p style="margin-top:8px;font-weight:500">Golden Yellow</p><p style="font-size:12px;color:var(--muted)">#FFC928</p><p style="font-size:12px;color:var(--muted)">Supporting colour</p></div>
+        <div><div style="height:64px;background:#FFE4B8;border:1px solid var(--line)"></div><p style="margin-top:8px;font-weight:500">Soft Cream</p><p style="font-size:12px;color:var(--muted)">#FFE4B8</p><p style="font-size:12px;color:var(--muted)">Supporting colour</p></div>
+        <div><div style="height:64px;background:#F3F4F6;border:1px solid var(--line)"></div><p style="margin-top:8px;font-weight:500">Light Grey</p><p style="font-size:12px;color:var(--muted)">#F3F4F6</p><p style="font-size:12px;color:var(--muted)">Supporting colour</p></div>
+      </div>
+    </div>
   </section>
   <section class="section">
-    <div class="section-label"><span class="num-circle">02</span><h2>Related service</h2></div>
+    <div class="section-label"><span class="num-circle">05</span><h2>Related service</h2></div>
     <p class="body-copy">See more app identity work and how pixelGrafik approaches similar commissions.</p>
     <div class="inline-links"><a href="./logo-design.html">Explore the related service <span class="link-arrow" style="color:#ca4237">↗</span></a><a href="./work.html">View all projects <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
   </section>
   <section class="section t-cta">
-    <div class="section-label"><span class="num-circle">03</span><h2>Next step</h2></div>
+    <div class="section-label"><span class="num-circle">06</span><h2>Next step</h2></div>
     <p class="lead">Have a similar project in mind? Tell us your brief and we will confirm scope and turnaround.</p>
     <div class="inline-links"><a href="./contact.html">Start a project <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
   </section>
-</main></main>
+</main>
 
 <footer class="site-footer">
   <div class="footer-brand">pixelGrafik<sup>&reg;</sup></div>
@@ -183,37 +266,17 @@
 
   <div class="footer-bottom"><span>Graphic design, brand identity &amp; print</span><span class="footer-legal"><a href="./copyright-disclaimer.html">Copyright Disclaimer</a><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms-conditions.html">Terms &amp; Conditions</a></span><span>© 2026 Rajeev Srivastava · pixelGrafik</span></div>
 </footer>
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Project image preview">
+  <button class="modal-close" id="close-lightbox" type="button">Close &times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous image">&#8592;</button>
+  <img id="lightbox-img" src="" width="1200" height="900" alt="Project preview">
+  <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next image">&#8594;</button>
+  <p class="lightbox-caption" id="lightbox-caption"></p>
+</div>
+
 
 <button class="to-top" id="to-top" type="button" aria-label="Back to top">↑</button>
-<div class="lightbox" id="logo-lightbox" role="dialog" aria-modal="true" aria-label="Logo preview" aria-hidden="true">
-  <button class="lightbox-close" type="button" aria-label="Close logo preview">&times;</button>
-  <figure><img src="" width="1200" height="900" alt="Project preview"><figcaption></figcaption></figure>
-</div>
-<script>
-(function () {
-  var lb = document.getElementById('logo-lightbox');
-  if (!lb) return;
-  var img = lb.querySelector('img');
-  var cap = lb.querySelector('figcaption');
-  function close() { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); img.src = ''; }
-  document.querySelectorAll('#logo .logo-open').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var thumb = btn.querySelector('img');
-      img.src = btn.getAttribute('data-full');
-      img.alt = thumb ? thumb.alt : '';
-      var card = btn.closest('.w-card');
-      var title = card && card.querySelector('.w-cap b');
-      cap.textContent = title ? title.textContent : '';
-      lb.classList.add('open');
-      lb.setAttribute('aria-hidden', 'false');
-      lb.querySelector('.lightbox-close').focus();
-    });
-  });
-  lb.querySelector('.lightbox-close').addEventListener('click', close);
-  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-})();
-</script>
+
 <script>
 (function(){
   document.querySelectorAll('.w-share-toggle').forEach(function(btn){
