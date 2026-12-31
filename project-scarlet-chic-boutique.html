@@ -25,7 +25,7 @@
   <meta property="og:url" content="https://pixelgrafik.ai.studio/project-scarlet-chic-boutique.html" />
   <meta property="og:site_name" content="pixelGrafik">
   <meta property="og:locale" content="en_IN">
-  <meta property="og:image" content="https://pixelgrafik.ai.studio/images/logo-scarlet-chic.jpg" />
+  <meta property="og:image" content="https://pixelgrafik.ai.studio/images/scb-hero.webp" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230D0D0F'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='18' font-weight='bold' text-anchor='middle' fill='%23F1F1EF'%3EP%3C/text%3E%3C/svg%3E">
   <script src="./analytics.js" defer></script>
   <script type="module" crossorigin src="./assets/main-K8M3X5V2.js"></script>
@@ -70,7 +70,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Scarlet Chic Boutique - Retail identity | pixelGrafik" />
   <meta name="twitter:description" content="Scarlet Chic Boutique · Retail identity design by pixelGrafik. View the project artwork, deliverables context and related design services." />
-  <meta name="twitter:image" content="https://pixelgrafik.ai.studio/images/logo-scarlet-chic.jpg" />
+  <meta name="twitter:image" content="https://pixelgrafik.ai.studio/images/scb-hero.webp" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GTKJ12NZV4"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -90,16 +90,16 @@
 
 <meta property="og:image:width" content="1169" />
 <meta property="og:image:height" content="827" />
-<meta property="og:image:alt" content="Scarlet Chic Boutique logo" />
-<meta name="twitter:image:alt" content="Scarlet Chic Boutique logo" /><script type="application/ld+json">
+<meta property="og:image:alt" content="Woman in a bright pink blazer holding a Scarlet Chic Boutique shopping bag with ribbon logo on a city street" />
+<meta name="twitter:image:alt" content="Woman in a bright pink blazer holding a Scarlet Chic Boutique shopping bag with ribbon logo on a city street" /><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ImageObject",
   "name": "Scarlet Chic Boutique - Retail identity | pixelGrafik",
-  "caption": "Scarlet Chic Boutique logo",
+  "caption": "Woman in a bright pink blazer holding a Scarlet Chic Boutique shopping bag with ribbon logo on a city street",
   "description": "Scarlet Chic Boutique · Retail identity design by pixelGrafik. View the project artwork, deliverables context and related design services.",
-  "contentUrl": "https://pixelgrafik.ai.studio/images/logo-scarlet-chic.jpg",
-  "thumbnailUrl": "https://pixelgrafik.ai.studio/images/logo-scarlet-chic.jpg",
+  "contentUrl": "https://pixelgrafik.ai.studio/images/scb-hero.webp",
+  "thumbnailUrl": "https://pixelgrafik.ai.studio/images/scb-hero.webp",
   "url": "https://pixelgrafik.ai.studio/project-scarlet-chic-boutique.html",
   "creator": {
     "@type": "Person",
@@ -119,6 +119,34 @@
 }
 </script>
 <style>.brief h3{font-size:21px;font-weight:500;letter-spacing:-.02em;margin:34px 0 10px}.brief h3:first-child{margin-top:0}.brief p,.brief ul{margin:0 0 14px;line-height:1.7}.brief ul{padding-left:22px}.brief b{font-weight:500}.brief-meta{margin-bottom:6px!important}</style>
+<style>#work-track .project-name{font-size:11px;line-height:1.2;letter-spacing:-.01em}#work-track .project-visual{padding:12px}</style>
+<script>
+(function(){
+  function restore(){
+    document.querySelectorAll('#work-track .project img[data-thumb]').forEach(function(i){i.src=i.dataset.thumb;i.removeAttribute('data-thumb');});
+  }
+  document.addEventListener('click',function(ev){
+    var t=ev.target,card=t&&t.closest&&t.closest('#work-track .project');
+    if(card){
+      var img=card.querySelector('img'),full=card.getAttribute('data-full');
+      if(img&&full){img.dataset.thumb=img.getAttribute('src');img.src=full;}
+      return;
+    }
+    if(t&&(t.id==='close-lightbox'||t.id==='lightbox'))restore();
+  },true);
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape')restore();});
+  function watch(){
+    var box=document.getElementById('lightbox-img');
+    if(!box||!window.MutationObserver)return;
+    new MutationObserver(function(){
+      var m=(box.getAttribute('src')||'').match(/scb-thumb-(\d+)\.webp/);
+      if(m)box.src='./images/scb-large-'+m[1]+'.webp';
+    }).observe(box,{attributes:true,attributeFilter:['src']});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watch);
+  else watch();
+})();
+</script>
 </head><body>
 <a class="sr-only" href="#main">Skip to content</a>
 
@@ -159,10 +187,30 @@
       <p class="body-copy">Logo design and brand identity for a fashion and lifestyle boutique — an expressive script wordmark with a flowing ribbon-inspired symbol.</p>
       <div class="inline-links"><a href="./contact.html">Start a project <span class="link-arrow" style="color:#ca4237">↗</span></a><a href="./work.html#scarlet-chic-boutique">Back to portfolio <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
     </div>
-    <div class="w-visual" style="border:1px solid var(--line);background:var(--paper-2)"><img src="./images/logo-scarlet-chic.jpg" width="1169" height="827" alt="Scarlet Chic Boutique logo" style="width:100%;height:auto;display:block"></div>
+    <div class="w-visual" style="border:1px solid var(--line);background:var(--paper-2)"><img src="./images/scb-hero.webp" width="1125" height="703" alt="Woman in a bright pink blazer holding a Scarlet Chic Boutique shopping bag with ribbon logo on a city street" style="width:100%;height:auto;display:block"></div>
+  </section>
+  <section class="section work" id="work">
+    <div class="section-label"><b class="num-circle">02</b> Selected work</div>
+    <div class="work-head"><p class="lead" style="font-size:clamp(20px,2.4vw,30px);">Scarlet Chic Boutique logo applications across print, packaging and retail.</p><div class="filters"><span>All 7</span><span>Brand applications</span></div></div>
+    <div class="work-scroller">
+      <div class="work-grid" id="work-track">
+          <button class="project" type="button" data-full="./images/scb-large-1.webp"><div class="project-visual"><img src="./images/scb-thumb-1.webp" width="460" height="375" alt="Scarlet Chic Boutique business card with ribbon logo and pink gradient accents" loading="lazy"><span class="project-name">Business card</span></div><div class="project-meta"><span>01 - Brand application</span><span>SCARLET CHIC</span></div></button>
+          <button class="project" type="button" data-full="./images/scb-large-2.webp"><div class="project-visual"><img src="./images/scb-thumb-2.webp" width="460" height="375" alt="Scarlet Chic Boutique shopping carry bag with ribbon emblem" loading="lazy"><span class="project-name">Carry bag</span></div><div class="project-meta"><span>02 - Brand application</span><span>SCARLET CHIC</span></div></button>
+          <button class="project" type="button" data-full="./images/scb-large-3.webp"><div class="project-visual"><img src="./images/scb-thumb-3.webp" width="460" height="375" alt="Scarlet Chic Boutique storefront signboard with ribbon logo" loading="lazy"><span class="project-name">Signboard</span></div><div class="project-meta"><span>03 - Brand application</span><span>SCARLET CHIC</span></div></button>
+          <button class="project" type="button" data-full="./images/scb-large-4.webp"><div class="project-visual"><img src="./images/scb-thumb-4.webp" width="460" height="375" alt="Scarlet Chic Boutique social media graphic with vibrant pink and coral gradient" loading="lazy"><span class="project-name">Social media</span></div><div class="project-meta"><span>04 - Brand application</span><span>SCARLET CHIC</span></div></button>
+          <button class="project" type="button" data-full="./images/scb-large-5.webp"><div class="project-visual"><img src="./images/scb-thumb-5.webp" width="460" height="375" alt="Scarlet Chic Boutique store branding and interior presentation" loading="lazy"><span class="project-name">Store branding</span></div><div class="project-meta"><span>05 - Brand application</span><span>SCARLET CHIC</span></div></button>
+          <button class="project" type="button" data-full="./images/scb-large-6.webp"><div class="project-visual"><img src="./images/scb-thumb-6.webp" width="460" height="375" alt="Scarlet Chic Boutique clothing tag and label design" loading="lazy"><span class="project-name">Clothing tag</span></div><div class="project-meta"><span>06 - Brand application</span><span>SCARLET CHIC</span></div></button>
+          <button class="project" type="button" data-full="./images/scb-large-7.webp"><div class="project-visual"><img src="./images/scb-thumb-7.webp" width="460" height="375" alt="Woman in bright pink blazer carrying Scarlet Chic Boutique shopping bag" loading="lazy"><span class="project-name">Women in style</span></div><div class="project-meta"><span>07 - Brand application</span><span>SCARLET CHIC</span></div></button>
+      </div>
+      <div class="work-controls">
+        <button class="work-arrow" id="work-prev" type="button" aria-label="Previous projects">&#8592;</button>
+        <span class="work-progress" id="work-progress">01 / 07</span>
+        <button class="work-arrow" id="work-next" type="button" aria-label="Next projects">&#8594;</button>
+      </div>
+    </div>
   </section>
   <section class="section" id="creative-brief">
-    <div class="section-label"><span class="num-circle">02</span><h2>Creative Brief – Scarlet Chic Boutique</h2></div>
+    <div class="section-label"><span class="num-circle">03</span><h2>Creative Brief – Scarlet Chic Boutique</h2></div>
     <div class="brief">
 <h3>Creative Brief – Scarlet Chic Boutique</h3>
 <p class="brief-meta"><b>Brand Name:</b> Scarlet Chic Boutique</p>
@@ -216,7 +264,7 @@
     </div>
   </section>
   <section class="section" id="colour-palette">
-    <div class="section-label"><span class="num-circle">03</span><h2>Colour palette</h2></div>
+    <div class="section-label"><span class="num-circle">04</span><h2>Colour palette</h2></div>
     <p class="body-copy">Vibrant pink, coral, orange, and yellow gradients create a youthful, energetic, and feminine appearance, with black typography for contrast and sophistication.</p>
     <div class="s-card" style="margin-top:24px">
       <b>Primary brand colours</b>
@@ -230,12 +278,12 @@
     </div>
   </section>
   <section class="section">
-    <div class="section-label"><span class="num-circle">04</span><h2>Related service</h2></div>
+    <div class="section-label"><span class="num-circle">05</span><h2>Related service</h2></div>
     <p class="body-copy">See more retail identity work and how pixelGrafik approaches similar commissions.</p>
     <div class="inline-links"><a href="./logo-design.html">Explore the related service <span class="link-arrow" style="color:#ca4237">↗</span></a><a href="./work.html">View all projects <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
   </section>
   <section class="section t-cta">
-    <div class="section-label"><span class="num-circle">05</span><h2>Next step</h2></div>
+    <div class="section-label"><span class="num-circle">06</span><h2>Next step</h2></div>
     <p class="lead">Have a similar project in mind? Tell us your brief and we will confirm scope and turnaround.</p>
     <div class="inline-links"><a href="./contact.html">Start a project <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
   </section>
