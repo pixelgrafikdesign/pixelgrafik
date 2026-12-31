@@ -92,6 +92,35 @@
 <meta property="og:image:height" content="490" />
 <meta property="og:image:alt" content="Visual Notes App Logo" />
 <meta name="twitter:image:alt" content="Visual Notes App Logo" /><style>.brief h3{font-size:21px;font-weight:500;letter-spacing:-.02em;margin:34px 0 10px}.brief p,.brief ul{margin:0 0 14px;line-height:1.7}.brief ul{padding-left:22px}.brief b{font-weight:500}</style>
+<style>#work-track .project-name{font-size:14px;line-height:1.2;letter-spacing:-.01em}#work-track .project-visual{padding:14px}</style>
+<script>
+(function(){
+  var map={1:3,2:2,3:1};
+  function restore(){
+    document.querySelectorAll('#work-track .project img[data-thumb]').forEach(function(i){i.src=i.dataset.thumb;i.removeAttribute('data-thumb');});
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target,card=t&&t.closest&&t.closest('#work-track .project');
+    if(card){
+      var img=card.querySelector('img'),full=card.getAttribute('data-full');
+      if(img&&full){img.dataset.thumb=img.getAttribute('src');img.src=full;}
+      return;
+    }
+    if(t&&(t.id==='close-lightbox'||t.id==='lightbox'))restore();
+  },true);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')restore();});
+  function watch(){
+    var box=document.getElementById('lightbox-img');
+    if(!box||!window.MutationObserver)return;
+    new MutationObserver(function(){
+      var m=(box.getAttribute('src')||'').match(/visual-notes-thumb-(\d+)\.webp/);
+      if(m)box.src='./images/visual-notes-slide'+map[Number(m[1])]+'.webp';
+    }).observe(box,{attributes:true,attributeFilter:['src']});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watch);
+  else watch();
+})();
+</script>
 </head><body>
 <a class="sr-only" href="#main">Skip to content</a>
 
@@ -139,9 +168,9 @@
     <div class="work-head"><p class="lead" style="font-size:clamp(20px,2.4vw,30px);">Visual Notes brand presentation slides.</p><div class="filters"><span>All 3</span><span>Brand identity</span></div></div>
     <div class="work-scroller">
       <div class="work-grid" id="work-track">
-          <button class="project" type="button"><div class="project-visual"><img src="./images/visual-notes-slide1.webp" width="1200" height="900" alt="Visual Notes - Visual identity abstract shapes slide" loading="lazy"><span class="project-name">Slide 01</span></div><div class="project-meta"><span>01 - Brand presentation</span><span>VISUAL NOTES</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/visual-notes-slide2.webp" width="1200" height="900" alt="Visual Notes - Website and SaaS landing page mockup" loading="lazy"><span class="project-name">Slide 02</span></div><div class="project-meta"><span>02 - Brand presentation</span><span>VISUAL NOTES</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/visual-notes-slide3.webp" width="1200" height="900" alt="Visual Notes - Desktop and mobile web application presentation" loading="lazy"><span class="project-name">Slide 03</span></div><div class="project-meta"><span>03 - Brand presentation</span><span>VISUAL NOTES</span></div></button>
+          <button class="project" type="button" data-full="./images/visual-notes-slide3.webp"><div class="project-visual"><img src="./images/visual-notes-thumb-1.webp" width="460" height="375" alt="Visual Notes - Website and mobile presentation" loading="lazy"><span class="project-name">Website &amp; mobile presentation</span></div><div class="project-meta"><span>01 - Brand presentation</span><span>VISUAL NOTES</span></div></button>
+          <button class="project" type="button" data-full="./images/visual-notes-slide2.webp"><div class="project-visual"><img src="./images/visual-notes-thumb-2.webp" width="460" height="375" alt="Visual Notes - SaaS landing page mockup" loading="lazy"><span class="project-name">SaaS landing page mockup</span></div><div class="project-meta"><span>02 - Brand presentation</span><span>VISUAL NOTES</span></div></button>
+          <button class="project" type="button" data-full="./images/visual-notes-slide1.webp"><div class="project-visual"><img src="./images/visual-notes-thumb-3.webp" width="460" height="375" alt="Visual Notes - Abstract brand shapes" loading="lazy"><span class="project-name">Abstract brand shapes</span></div><div class="project-meta"><span>03 - Brand presentation</span><span>VISUAL NOTES</span></div></button>
       </div>
       <div class="work-controls">
         <button class="work-arrow" id="work-prev" type="button" aria-label="Previous projects">&#8592;</button>
