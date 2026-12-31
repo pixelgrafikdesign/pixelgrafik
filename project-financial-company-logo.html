@@ -94,17 +94,30 @@
 <meta name="twitter:image:alt" content="Financial Company Logo" /><style>.brief h3{font-size:21px;font-weight:500;letter-spacing:-.02em;margin:34px 0 10px}.brief p,.brief ul{margin:0 0 14px;line-height:1.7}.brief ul{padding-left:22px}.brief b{font-weight:500}.brief-kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}.brief-title{font-size:clamp(22px,2.6vw,30px);font-weight:500;letter-spacing:-.03em;margin-bottom:22px}.archer-stage{display:flex;justify-content:center;align-items:center;background:var(--paper-2);border:1px solid var(--line);padding:clamp(16px,3vw,40px)}.archer-stage img{max-width:760px;width:100%;height:auto;display:block}</style>
 <script>
 (function(){
+  var idx=0;
+  function cards(){return [...document.querySelectorAll('#work-track .project')];}
+  function setFull(i){
+    var list=cards(),o=list.length/2,c=list[((i%o)+o)%o];
+    if(!c)return;
+    var img=c.querySelector('img'),full=c.getAttribute('data-full');
+    if(img&&full){if(!img.dataset.thumb)img.dataset.thumb=img.getAttribute('src');img.src=full;}
+  }
   function restore(){
     document.querySelectorAll('#work-track .project img[data-thumb]').forEach(function(i){i.src=i.dataset.thumb;i.removeAttribute('data-thumb');});
   }
   document.addEventListener('click',function(e){
-    var c=e.target.closest&&e.target.closest('#work-track .project');
-    if(!c)return;
-    var img=c.querySelector('img'),full=c.getAttribute('data-full');
-    if(img&&full){img.dataset.thumb=img.getAttribute('src');img.src=full;}
+    var t=e.target,card=t&&t.closest&&t.closest('#work-track .project');
+    if(card){idx=cards().indexOf(card)%12;setFull(idx);return;}
+    if(t&&t.id==='lightbox-next'){idx++;setFull(idx);return;}
+    if(t&&t.id==='lightbox-prev'){idx--;setFull(idx);return;}
+    if(t&&(t.id==='close-lightbox'||t.id==='lightbox'))restore();
   },true);
-  document.addEventListener('click',function(e){if(e.target.id==='close-lightbox'||e.target.id==='lightbox')restore();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')restore();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){restore();return;}
+    if(document.getElementById('lightbox').hidden)return;
+    if(e.key==='ArrowRight'){idx++;setFull(idx);}
+    if(e.key==='ArrowLeft'){idx--;setFull(idx);}
+  },true);
 })();
 </script>
 </head><body>
