@@ -92,6 +92,21 @@
 <meta property="og:image:height" content="421" />
 <meta property="og:image:alt" content="Financial Company Logo" />
 <meta name="twitter:image:alt" content="Financial Company Logo" /><style>.brief h3{font-size:21px;font-weight:500;letter-spacing:-.02em;margin:34px 0 10px}.brief p,.brief ul{margin:0 0 14px;line-height:1.7}.brief ul{padding-left:22px}.brief b{font-weight:500}.brief-kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}.brief-title{font-size:clamp(22px,2.6vw,30px);font-weight:500;letter-spacing:-.03em;margin-bottom:22px}.archer-stage{display:flex;justify-content:center;align-items:center;background:var(--paper-2);border:1px solid var(--line);padding:clamp(16px,3vw,40px)}.archer-stage img{max-width:760px;width:100%;height:auto;display:block}</style>
+<script>
+(function(){
+  function restore(){
+    document.querySelectorAll('#work-track .project img[data-thumb]').forEach(function(i){i.src=i.dataset.thumb;i.removeAttribute('data-thumb');});
+  }
+  document.addEventListener('click',function(e){
+    var c=e.target.closest&&e.target.closest('#work-track .project');
+    if(!c)return;
+    var img=c.querySelector('img'),full=c.getAttribute('data-full');
+    if(img&&full){img.dataset.thumb=img.getAttribute('src');img.src=full;}
+  },true);
+  document.addEventListener('click',function(e){if(e.target.id==='close-lightbox'||e.target.id==='lightbox')restore();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')restore();});
+})();
+</script>
 </head><body>
 <a class="sr-only" href="#main">Skip to content</a>
 
@@ -136,24 +151,25 @@
   </section>
   <section class="section work" id="work">
     <div class="section-label"><b class="num-circle">02</b> Selected work</div>
-    <div class="work-head"><p class="lead" style="font-size:clamp(20px,2.4vw,30px);">Logo concepts and mockups for Archer Business Capital.</p><div class="filters"><span>All 11</span><span>Logo concepts</span></div></div>
+    <div class="work-head"><p class="lead" style="font-size:clamp(20px,2.4vw,30px);">Logo concepts and mockups for Archer Business Capital.</p><div class="filters"><span>All 12</span><span>Logo concepts</span></div></div>
     <div class="work-scroller">
       <div class="work-grid" id="work-track">
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-1.webp" width="442" height="405" alt="Archer Business Capital logo concept 1" loading="lazy"><span class="project-name">Concept 01</span></div><div class="project-meta"><span>01 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-2.webp" width="442" height="405" alt="Archer Business Capital logo concept 2" loading="lazy"><span class="project-name">Concept 02</span></div><div class="project-meta"><span>02 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-3.webp" width="442" height="405" alt="Archer Business Capital logo concept 3" loading="lazy"><span class="project-name">Concept 03</span></div><div class="project-meta"><span>03 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-4.webp" width="442" height="405" alt="Archer Business Capital logo concept 4" loading="lazy"><span class="project-name">Concept 04</span></div><div class="project-meta"><span>04 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-5.webp" width="442" height="405" alt="Archer Business Capital logo concept 5" loading="lazy"><span class="project-name">Concept 05</span></div><div class="project-meta"><span>05 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-6.webp" width="442" height="405" alt="Archer Business Capital logo concept 6" loading="lazy"><span class="project-name">Concept 06</span></div><div class="project-meta"><span>06 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-7.webp" width="442" height="405" alt="Archer Business Capital logo concept 7" loading="lazy"><span class="project-name">Concept 07</span></div><div class="project-meta"><span>07 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-8.webp" width="442" height="405" alt="Archer Business Capital logo concept 8" loading="lazy"><span class="project-name">Concept 08</span></div><div class="project-meta"><span>08 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-9.webp" width="442" height="405" alt="Archer Business Capital logo concept 9" loading="lazy"><span class="project-name">Concept 09</span></div><div class="project-meta"><span>09 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-10.webp" width="442" height="405" alt="Archer Business Capital logo concept 10" loading="lazy"><span class="project-name">Concept 10</span></div><div class="project-meta"><span>10 - Logo concept</span><span>ARCHER</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/archer-concept-11.webp" width="442" height="405" alt="Archer Business Capital logo concept 11" loading="lazy"><span class="project-name">Concept 11</span></div><div class="project-meta"><span>11 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-1.webp"><div class="project-visual"><img src="./images/archer-thumb-1.webp" width="460" height="375" alt="Archer Business Capital logo concept 01" loading="lazy"><span class="project-name">Concept 01</span></div><div class="project-meta"><span>01 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-2.webp"><div class="project-visual"><img src="./images/archer-thumb-2.webp" width="460" height="375" alt="Archer Business Capital logo concept 02" loading="lazy"><span class="project-name">Concept 02</span></div><div class="project-meta"><span>02 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-3.webp"><div class="project-visual"><img src="./images/archer-thumb-3.webp" width="460" height="375" alt="Archer Business Capital logo concept 03" loading="lazy"><span class="project-name">Concept 03</span></div><div class="project-meta"><span>03 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-4.webp"><div class="project-visual"><img src="./images/archer-thumb-4.webp" width="460" height="375" alt="Archer Business Capital logo concept 04" loading="lazy"><span class="project-name">Concept 04</span></div><div class="project-meta"><span>04 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-5.webp"><div class="project-visual"><img src="./images/archer-thumb-5.webp" width="460" height="375" alt="Archer Business Capital logo concept 05" loading="lazy"><span class="project-name">Concept 05</span></div><div class="project-meta"><span>05 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-6.webp"><div class="project-visual"><img src="./images/archer-thumb-6.webp" width="460" height="375" alt="Archer Business Capital logo concept 06" loading="lazy"><span class="project-name">Concept 06</span></div><div class="project-meta"><span>06 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-7.webp"><div class="project-visual"><img src="./images/archer-thumb-7.webp" width="460" height="375" alt="Archer Business Capital logo concept 07" loading="lazy"><span class="project-name">Concept 07</span></div><div class="project-meta"><span>07 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-8.webp"><div class="project-visual"><img src="./images/archer-thumb-8.webp" width="460" height="375" alt="Archer Business Capital logo concept 08" loading="lazy"><span class="project-name">Concept 08</span></div><div class="project-meta"><span>08 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-9.webp"><div class="project-visual"><img src="./images/archer-thumb-9.webp" width="460" height="375" alt="Archer Business Capital logo concept 09" loading="lazy"><span class="project-name">Concept 09</span></div><div class="project-meta"><span>09 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-10.webp"><div class="project-visual"><img src="./images/archer-thumb-10.webp" width="460" height="375" alt="Archer Business Capital logo concept 10" loading="lazy"><span class="project-name">Concept 10</span></div><div class="project-meta"><span>10 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-11.webp"><div class="project-visual"><img src="./images/archer-thumb-11.webp" width="460" height="375" alt="Archer Business Capital logo concept 11" loading="lazy"><span class="project-name">Concept 11</span></div><div class="project-meta"><span>11 - Logo concept</span><span>ARCHER</span></div></button>
+          <button class="project" type="button" data-full="./images/archer-large-12.webp"><div class="project-visual"><img src="./images/archer-thumb-12.webp" width="460" height="375" alt="Archer Business Capital logo concept 12" loading="lazy"><span class="project-name">Concept 12</span></div><div class="project-meta"><span>12 - Logo concept</span><span>ARCHER</span></div></button>
       </div>
       <div class="work-controls">
         <button class="work-arrow" id="work-prev" type="button" aria-label="Previous projects">&#8592;</button>
-        <span class="work-progress" id="work-progress">01 / 11</span>
+        <span class="work-progress" id="work-progress">01 / 12</span>
         <button class="work-arrow" id="work-next" type="button" aria-label="Next projects">&#8594;</button>
       </div>
     </div>
