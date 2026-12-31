@@ -92,6 +92,34 @@
 <meta property="og:image:height" content="298" />
 <meta property="og:image:alt" content="Genetic Screening Lab logo" />
 <meta name="twitter:image:alt" content="Genetic Screening Lab logo" /><style>.brief h3{font-size:21px;font-weight:500;letter-spacing:-.02em;margin:34px 0 10px}.brief p,.brief ul{margin:0 0 14px;line-height:1.7}.brief ul{padding-left:22px}.brief b{font-weight:500}.brief h3:first-child{margin-top:0}.guide-card{border:1px solid var(--line);background:var(--paper-2);padding:22px;margin-top:16px}.guide-card h3{margin:0 0 8px;font-size:17px;font-weight:500}.guide-card p{margin:0;line-height:1.65;font-size:13px;color:var(--muted)}</style>
+<style>#work-track .project-name{font-size:11px;line-height:1.2;letter-spacing:-.01em}#work-track .project-visual{padding:12px}</style>
+<script>
+(function(){
+  function restore(){
+    document.querySelectorAll('#work-track .project img[data-thumb]').forEach(function(i){i.src=i.dataset.thumb;i.removeAttribute('data-thumb');});
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target,card=t&&t.closest&&t.closest('#work-track .project');
+    if(card){
+      var img=card.querySelector('img'),full=card.getAttribute('data-full');
+      if(img&&full){img.dataset.thumb=img.getAttribute('src');img.src=full;}
+      return;
+    }
+    if(t&&(t.id==='close-lightbox'||t.id==='lightbox'))restore();
+  },true);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')restore();});
+  function watch(){
+    var box=document.getElementById('lightbox-img');
+    if(!box||!window.MutationObserver)return;
+    new MutationObserver(function(){
+      var m=(box.getAttribute('src')||'').match(/pgx-thumb-(\d+)\.webp/);
+      if(m)box.src='./images/pgx-large-'+m[1]+'.webp';
+    }).observe(box,{attributes:true,attributeFilter:['src']});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watch);
+  else watch();
+})();
+</script>
 </head><body>
 <a class="sr-only" href="#main">Skip to content</a>
 
@@ -132,26 +160,23 @@
       <p class="body-copy">Brand and marketing system for Premier Genomics ("One Step Closer®")—clinical-grade pharmacogenomics, buccal swab testing and patient communications.</p>
       <div class="inline-links"><a href="./contact.html">Start a project <span class="link-arrow" style="color:#ca4237">↗</span></a><a href="./work.html#genetic-screening-lab">Back to portfolio <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
     </div>
-    <div class="w-visual" style="border:1px solid var(--line);background:#FFFFFF"><img src="./images/premier-genomics-hero.webp" width="1200" height="900" alt="Premier Genomics website homepage mockup" style="width:100%;height:auto;display:block"></div>
+    <div class="w-visual" style="border:1px solid var(--line);background:#FFFFFF"><img src="./images/pgx-hero.webp" width="1125" height="703" alt="Premier Genomics clinical team and DNA visual" style="width:100%;height:auto;display:block"></div>
   </section>
   <section class="section work" id="work">
     <div class="section-label"><b class="num-circle">02</b> Selected work</div>
-    <div class="work-head"><p class="lead" style="font-size:clamp(20px,2.4vw,30px);">Premier Genomics website, patient guides, diagrams and collateral.</p><div class="filters"><span>All 9</span><span>Brand &amp; collateral</span></div></div>
+    <div class="work-head"><p class="lead" style="font-size:clamp(20px,2.4vw,30px);">Premier Genomics website, patient guides, diagrams and collateral.</p><div class="filters"><span>All 6</span><span>Brand &amp; collateral</span></div></div>
     <div class="work-scroller">
       <div class="work-grid" id="work-track">
-          <button class="project" type="button"><div class="project-visual"><img src="./images/premier-genomics-1.webp" width="1200" height="900" alt="Premier Genomics - Pharmacogenomics rack card" loading="lazy"><span class="project-name">Pharmacogenomics rack card</span></div><div class="project-meta"><span>01 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/premier-genomics-2.webp" width="1200" height="900" alt="Premier Genomics - Buccal swab DNA collection guide" loading="lazy"><span class="project-name">Buccal swab DNA collection guide</span></div><div class="project-meta"><span>02 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/premier-genomics-3.webp" width="1200" height="900" alt="Premier Genomics - Website homepage mockup" loading="lazy"><span class="project-name">Website homepage mockup</span></div><div class="project-meta"><span>03 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/premier-genomics-4.webp" width="1200" height="900" alt="Premier Genomics - E-newsletter and promo sheet" loading="lazy"><span class="project-name">E-newsletter and promo sheet</span></div><div class="project-meta"><span>04 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/premier-genomics-5.webp" width="1200" height="900" alt="Premier Genomics - Executive business card" loading="lazy"><span class="project-name">Executive business card</span></div><div class="project-meta"><span>05 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/premier-genomics-6.webp" width="1200" height="900" alt="Premier Genomics - Patient journey and dosage diagram" loading="lazy"><span class="project-name">Patient journey and dosage diagram</span></div><div class="project-meta"><span>06 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/premier-genomics-7.webp" width="1200" height="900" alt="Premier Genomics - Cystic fibrosis carrier diagram" loading="lazy"><span class="project-name">Cystic fibrosis carrier diagram</span></div><div class="project-meta"><span>07 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/premier-genomics-8.webp" width="1200" height="900" alt="Premier Genomics - Dose recommendations graphic" loading="lazy"><span class="project-name">Dose recommendations graphic</span></div><div class="project-meta"><span>08 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
-          <button class="project" type="button"><div class="project-visual"><img src="./images/premier-genomics-9.webp" width="1200" height="900" alt="Premier Genomics - Premier Genomics master logo" loading="lazy"><span class="project-name">Premier Genomics master logo</span></div><div class="project-meta"><span>09 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
+          <button class="project" type="button" data-full="./images/pgx-large-1.webp"><div class="project-visual"><img src="./images/pgx-thumb-1.webp" width="460" height="375" alt="Premier Genomics - Master logo and lockups" loading="lazy"><span class="project-name">Master logo &amp; lockups</span></div><div class="project-meta"><span>01 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
+          <button class="project" type="button" data-full="./images/pgx-large-2.webp"><div class="project-visual"><img src="./images/pgx-thumb-2.webp" width="460" height="375" alt="Premier Genomics - Buccal swab kit brochure" loading="lazy"><span class="project-name">Buccal swab kit brochure</span></div><div class="project-meta"><span>02 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
+          <button class="project" type="button" data-full="./images/pgx-large-3.webp"><div class="project-visual"><img src="./images/pgx-thumb-3.webp" width="460" height="375" alt="Premier Genomics - Pharmacogenomics flyer" loading="lazy"><span class="project-name">Pharmacogenomics flyer</span></div><div class="project-meta"><span>03 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
+          <button class="project" type="button" data-full="./images/pgx-large-4.webp"><div class="project-visual"><img src="./images/pgx-thumb-4.webp" width="460" height="375" alt="Premier Genomics - Collection kit flyer" loading="lazy"><span class="project-name">Collection kit flyer</span></div><div class="project-meta"><span>04 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
+          <button class="project" type="button" data-full="./images/pgx-large-5.webp"><div class="project-visual"><img src="./images/pgx-thumb-5.webp" width="460" height="375" alt="Premier Genomics - Rack card front and back" loading="lazy"><span class="project-name">Rack card front &amp; back</span></div><div class="project-meta"><span>05 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
+          <button class="project" type="button" data-full="./images/pgx-large-6.webp"><div class="project-visual"><img src="./images/pgx-thumb-6.webp" width="460" height="375" alt="Premier Genomics - Website mockup" loading="lazy"><span class="project-name">Website mockup</span></div><div class="project-meta"><span>06 - Brand &amp; collateral</span><span>PREMIER GENOMICS</span></div></button>
       </div>
       <div class="work-controls">
         <button class="work-arrow" id="work-prev" type="button" aria-label="Previous projects">&#8592;</button>
-        <span class="work-progress" id="work-progress">01 / 09</span>
+        <span class="work-progress" id="work-progress">01 / 06</span>
         <button class="work-arrow" id="work-next" type="button" aria-label="Next projects">&#8594;</button>
       </div>
     </div>
