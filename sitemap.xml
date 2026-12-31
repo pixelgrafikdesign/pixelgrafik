@@ -1,191 +1,1711 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pixelgrafik.ai.studio/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/ronin.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - ronin</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/banyan.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - banyan</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/alexasleep.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - alexasleep</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/pipefuser.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - pipefuser</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/natturbos.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - natturbos</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/barbara.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - barbara</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/bombchica.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - bombchica</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/CoastalChic.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - CoastalChic</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/Alpha-Omega-Peptide.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - Alpha Omega Peptide</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-eli-home.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - web eli home</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-bw-home.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - web bw home</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-flawless.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - web supp flawless</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-peptidepro.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - web supp peptidepro</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-catalyst.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - web supp catalyst</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-iron.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - web supp iron</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/ascencious.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - ascencious</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-adoption.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - web adoption</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>Professional Graphic Designer | Logo Design | pixelGrafik - og image</image:title>
+      <image:caption>Graphic design studio working with clients in the USA, UK and Australia. Logo design, brand identity, web design, print and social media graphics.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/work.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-financial.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo financial</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-visual-notes.png</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo visual notes</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-niman.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo niman</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-aetrio.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo aetrio</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-scarlet-chic.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo scarlet chic</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-iconic-custom.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo iconic custom</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-geometrical.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo geometrical</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-marketing-agency.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo marketing agency</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-3d.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo 3d</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-sports.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo sports</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-real-estate.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo real estate</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-monogram.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo monogram</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-geometrical-2.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo geometrical 2</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-hand-drawn.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo hand drawn</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-genetic-lab.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo genetic lab</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-designs-2.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo designs 2</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-designs.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - logo designs</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-eli-home.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - web eli home</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-bw-home.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - web bw home</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-flawless.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - web supp flawless</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-peptidepro.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - web supp peptidepro</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-catalyst.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - web supp catalyst</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-iron.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - web supp iron</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-miley.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - web miley</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-tracktech.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - web tracktech</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-automotive-wide.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - social automotive wide</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-care-square.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - social care square</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-mk677-tall.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - social mk677 tall</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-spoollogic-tall.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - social spoollogic tall</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-glock-square.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - social glock square</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-health-wide.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - social health wide</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-tourtrip-vrindavan-red.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - social tourtrip vrindavan red</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-brijkishore-mothersday.jpg</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - social brijkishore mothersday</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/Alpha-Omega-Peptide.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - Alpha Omega Peptide</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>Logo, Branding &amp;amp; Print Portfolio | pixelGrafik - og image</image:title>
+      <image:caption>Browse custom logo systems, brand identity, packaging, print and web design projects from the pixelGrafik portfolio, with case studies and deliverables.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/about.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>About Us | Strategic Graphic Design &amp;amp; AI Creative Studio - accepta paypal payments</image:title>
+      <image:caption>Meet a creative designer blending visual craft, typography, and modern AI workflows to solve business challenges and build standout brands.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>About Us | Strategic Graphic Design &amp;amp; AI Creative Studio - og image</image:title>
+      <image:caption>Meet a creative designer blending visual craft, typography, and modern AI workflows to solve business challenges and build standout brands.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/logo-design.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Custom Logo Design Services &amp;amp; Vector Files | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Get a distinctive, scalable custom logo with full vector masters (.AI, .EPS, .SVG), CMYK/RGB splits, and a clear usage guide. Structured brief to final handoff.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>Custom Logo Design Services &amp;amp; Vector Files | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Get a distinctive, scalable custom logo with full vector masters (.AI, .EPS, .SVG), CMYK/RGB splits, and a clear usage guide. Structured brief to final handoff.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/brand-identity-design.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Brand Identity Design Services | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Brand identity design connecting logo, colour, typography and applications into one consistent system for businesses and startups.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>Brand Identity Design Services | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Brand identity design connecting logo, colour, typography and applications into one consistent system for businesses and startups.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/social-media-design.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-media-hero.webp</image:loc>
+      <image:title>Social Media Graphic Design Services | pixelGrafik - social media hero</image:title>
+      <image:caption>Social media graphics and ad creatives that stay on-brand, read at thumbnail size and keep up with a busy publishing schedule.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-automotive-wide.webp</image:loc>
+      <image:title>Social Media Graphic Design Services | pixelGrafik - social automotive wide</image:title>
+      <image:caption>Social media graphics and ad creatives that stay on-brand, read at thumbnail size and keep up with a busy publishing schedule.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-health-wide.webp</image:loc>
+      <image:title>Social Media Graphic Design Services | pixelGrafik - social health wide</image:title>
+      <image:caption>Social media graphics and ad creatives that stay on-brand, read at thumbnail size and keep up with a busy publishing schedule.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-care-square.webp</image:loc>
+      <image:title>Social Media Graphic Design Services | pixelGrafik - social care square</image:title>
+      <image:caption>Social media graphics and ad creatives that stay on-brand, read at thumbnail size and keep up with a busy publishing schedule.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-spoollogic-turbo.webp</image:loc>
+      <image:title>Social Media Graphic Design Services | pixelGrafik - social spoollogic turbo</image:title>
+      <image:caption>Social media graphics and ad creatives that stay on-brand, read at thumbnail size and keep up with a busy publishing schedule.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-few-hours-left.webp</image:loc>
+      <image:title>Social Media Graphic Design Services | pixelGrafik - social few hours left</image:title>
+      <image:caption>Social media graphics and ad creatives that stay on-brand, read at thumbnail size and keep up with a busy publishing schedule.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-spoollogic-he351ve.webp</image:loc>
+      <image:title>Social Media Graphic Design Services | pixelGrafik - social spoollogic he351ve</image:title>
+      <image:caption>Social media graphics and ad creatives that stay on-brand, read at thumbnail size and keep up with a busy publishing schedule.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-mk677.webp</image:loc>
+      <image:title>Social Media Graphic Design Services | pixelGrafik - social mk677</image:title>
+      <image:caption>Social media graphics and ad creatives that stay on-brand, read at thumbnail size and keep up with a busy publishing schedule.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Social Media Graphic Design Services | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Social media graphics and ad creatives that stay on-brand, read at thumbnail size and keep up with a busy publishing schedule.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/advertising-marketing-design.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Advertising &amp;amp; Marketing Design Services | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Advertising and marketing design services - campaign graphics, print ads, banners and digital creatives for brands in Lucknow and worldwide.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>Advertising &amp;amp; Marketing Design Services | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Advertising and marketing design services - campaign graphics, print ads, banners and digital creatives for brands in Lucknow and worldwide.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/website-banner-design.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-eli-home.webp</image:loc>
+      <image:title>Website Design Services &amp;amp; Banners | pixelGrafik - web eli home</image:title>
+      <image:caption>Website and banner design by Rajeev Srivastava - responsive layouts, UI/UX and hero graphics that match your brand identity.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-bw-home.webp</image:loc>
+      <image:title>Website Design Services &amp;amp; Banners | pixelGrafik - web bw home</image:title>
+      <image:caption>Website and banner design by Rajeev Srivastava - responsive layouts, UI/UX and hero graphics that match your brand identity.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-flawless.webp</image:loc>
+      <image:title>Website Design Services &amp;amp; Banners | pixelGrafik - web supp flawless</image:title>
+      <image:caption>Website and banner design by Rajeev Srivastava - responsive layouts, UI/UX and hero graphics that match your brand identity.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-miley.webp</image:loc>
+      <image:title>Website Design Services &amp;amp; Banners | pixelGrafik - web miley</image:title>
+      <image:caption>Website and banner design by Rajeev Srivastava - responsive layouts, UI/UX and hero graphics that match your brand identity.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Website Design Services &amp;amp; Banners | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Website and banner design by Rajeev Srivastava - responsive layouts, UI/UX and hero graphics that match your brand identity.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>Website Design Services &amp;amp; Banners | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Website and banner design by Rajeev Srivastava - responsive layouts, UI/UX and hero graphics that match your brand identity.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/print-design.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/bombchica.webp</image:loc>
+      <image:title>Professional Print Design Services | pixelGrafik - bombchica</image:title>
+      <image:caption>Print and packaging design for brochures, business cards and collateral - press-ready files with bleed, colour and finishing handled correctly.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Professional Print Design Services | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Print and packaging design for brochures, business cards and collateral - press-ready files with bleed, colour and finishing handled correctly.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>Professional Print Design Services | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Print and packaging design for brochures, business cards and collateral - press-ready files with bleed, colour and finishing handled correctly.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/branding-that-lasts.webp</image:loc>
+      <image:title>Logo, Print &amp;amp; Branding Tips Blog | pixelGrafik - branding that lasts</image:title>
+      <image:caption>Practical guides on logo design, print production, typography and brand identity systems from the pixelGrafik studio.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>Logo, Print &amp;amp; Branding Tips Blog | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Practical guides on logo design, print production, typography and brand identity systems from the pixelGrafik studio.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/print-details-that-matter.webp</image:loc>
+      <image:title>Logo, Print &amp;amp; Branding Tips Blog | pixelGrafik - print details that matter</image:title>
+      <image:caption>Practical guides on logo design, print production, typography and brand identity systems from the pixelGrafik studio.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/choosing-a-typeface.webp</image:loc>
+      <image:title>Logo, Print &amp;amp; Branding Tips Blog | pixelGrafik - choosing a typeface</image:title>
+      <image:caption>Practical guides on logo design, print production, typography and brand identity systems from the pixelGrafik studio.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/brief-to-final-file.webp</image:loc>
+      <image:title>Logo, Print &amp;amp; Branding Tips Blog | pixelGrafik - brief to final file</image:title>
+      <image:caption>Practical guides on logo design, print production, typography and brand identity systems from the pixelGrafik studio.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-assets-on-brand.webp</image:loc>
+      <image:title>Logo, Print &amp;amp; Branding Tips Blog | pixelGrafik - social assets on brand</image:title>
+      <image:caption>Practical guides on logo design, print production, typography and brand identity systems from the pixelGrafik studio.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Logo, Print &amp;amp; Branding Tips Blog | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Practical guides on logo design, print production, typography and brand identity systems from the pixelGrafik studio.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>Logo, Print &amp;amp; Branding Tips Blog | pixelGrafik - og image</image:title>
+      <image:caption>Practical guides on logo design, print production, typography and brand identity systems from the pixelGrafik studio.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-01.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/branding-that-lasts.webp</image:loc>
+      <image:title>Building a Brand That Lasts | pixelGrafik - branding that lasts</image:title>
+      <image:caption>A practical guide to building a brand that stays consistent and recognisable — from the first decision to the files your team uses every day.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Building a Brand That Lasts | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>A practical guide to building a brand that stays consistent and recognisable — from the first decision to the files your team uses every day.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-02.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>When to Refresh Your Logo | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Know when to refresh a logo, what to keep, and how a redesign can modernise a brand without losing the recognition it already has.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>When to Refresh Your Logo | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Know when to refresh a logo, what to keep, and how a redesign can modernise a brand without losing the recognition it already has.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-03.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/print-details-that-matter.webp</image:loc>
+      <image:title>Print Details That Matter | pixelGrafik - print details that matter</image:title>
+      <image:caption>The technical and tactile print details — paper, colour, finishing and press-ready files — that make a piece feel premium.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Print Details That Matter | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>The technical and tactile print details — paper, colour, finishing and press-ready files — that make a piece feel premium.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-04.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/choosing-a-typeface.webp</image:loc>
+      <image:title>Choosing a Typeface | pixelGrafik - choosing a typeface</image:title>
+      <image:caption>How to choose a typeface for your identity — a practical guide to type systems, legibility, contrast and font licensing.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Choosing a Typeface | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>How to choose a typeface for your identity — a practical guide to type systems, legibility, contrast and font licensing.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-05.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/brief-to-final-file.webp</image:loc>
+      <image:title>Brief to Final File | pixelGrafik - brief to final file</image:title>
+      <image:caption>Follow a typical design project from first brief to final file, including discovery, concepts, refinement, pre-press checks and delivery.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Brief to Final File | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Follow a typical design project from first brief to final file, including discovery, concepts, refinement, pre-press checks and delivery.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-06.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-assets-on-brand.webp</image:loc>
+      <image:title>On-Brand Social Assets | pixelGrafik - social assets on brand</image:title>
+      <image:caption>Learn how to keep social media graphics consistent with a brand identity, with practical advice on formats, templates and campaign assets.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>On-Brand Social Assets | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Learn how to keep social media graphics consistent with a brand identity, with practical advice on formats, templates and campaign assets.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/case-study-alpha-omega-peptide.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/Alpha-Omega-Peptide.webp</image:loc>
+      <image:title>Supplement Branding &amp;amp; Packaging Case Study | pixelGrafik - Alpha Omega Peptide</image:title>
+      <image:caption>How pixelGrafik built the Alpha-Omega-Peptide supplement brand: logo direction, packaging artwork, dielines and press-ready files.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Supplement Branding &amp;amp; Packaging Case Study | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>How pixelGrafik built the Alpha-Omega-Peptide supplement brand: logo direction, packaging artwork, dielines and press-ready files.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/case-study-banyan-interiors.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/banyan-interior-hero.webp</image:loc>
+      <image:title>Banyan Interiors Brand Identity System | pixelGrafik - banyan interior hero</image:title>
+      <image:caption>A brand identity system case study for Banyan Interiors: logo variants, colour and typography rules, stationery and web direction.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Banyan Interiors Brand Identity System | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>A brand identity system case study for Banyan Interiors: logo variants, colour and typography rules, stationery and web direction.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/case-study-boardwalk-realty.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-bw-home.webp</image:loc>
+      <image:title>BoardWalk Realty Website Design Case Study | pixelGrafik - web bw home</image:title>
+      <image:caption>How pixelGrafik designed the BoardWalk Realty website: responsive layouts, property presentation and build-ready web assets.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>BoardWalk Realty Website Design Case Study | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>How pixelGrafik designed the BoardWalk Realty website: responsive layouts, property presentation and build-ready web assets.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/testimonials.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Client Reviews | Logo Design Testimonials | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Read verified client reviews for logo redesign, branding and design work from pixelGrafik, an independent designer with 25 years of experience.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>Client Reviews | Logo Design Testimonials | pixelGrafik - og image</image:title>
+      <image:caption>Read verified client reviews for logo redesign, branding and design work from pixelGrafik, an independent designer with 25 years of experience.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/faqs.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Graphic Design FAQs | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Answers about pixelGrafik design services, process, timelines, logo redesign, deliverables and quotations for clients in the USA, UK and Australia.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>Graphic Design FAQs | pixelGrafik - og image</image:title>
+      <image:caption>Answers about pixelGrafik design services, process, timelines, logo redesign, deliverables and quotations for clients in the USA, UK and Australia.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/privacy-policy.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Privacy Policy | Rajeev Srivastava — pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>How pixelGrafik collects, uses and protects personal information submitted through contact forms and newsletter subscriptions.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>Privacy Policy | Rajeev Srivastava — pixelGrafik - og image</image:title>
+      <image:caption>How pixelGrafik collects, uses and protects personal information submitted through contact forms and newsletter subscriptions.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/copyright-disclaimer.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Copyright Disclaimer | Rajeev Srivastava — pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Copyright and intellectual property notice for pixelGrafik: ownership of content, permitted use, third-party trademarks and portfolio imagery.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>Copyright Disclaimer | Rajeev Srivastava — pixelGrafik - og image</image:title>
+      <image:caption>Copyright and intellectual property notice for pixelGrafik: ownership of content, permitted use, third-party trademarks and portfolio imagery.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/contact.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Contact Graphic Designer | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Start a project with pixelGrafik: logo design, brand identity, print and social media design proposals from Lucknow, India.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>Contact Graphic Designer | pixelGrafik - og image</image:title>
+      <image:caption>Start a project with pixelGrafik: logo design, brand identity, print and social media design proposals from Lucknow, India.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/terms-conditions.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Terms &amp;amp; Conditions | Rajeev Srivastava - pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Review pixelGrafik&apos;s terms and conditions for design projects, payments, revisions, deliverables, copyright, cancellation and website use.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/og-image.webp</image:loc>
+      <image:title>Terms &amp;amp; Conditions | Rajeev Srivastava - pixelGrafik - og image</image:title>
+      <image:caption>Review pixelGrafik&apos;s terms and conditions for design projects, payments, revisions, deliverables, copyright, cancellation and website use.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-07.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Fewer Print Surprises | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Learn how clear briefs, pre-press checks and proofs remove common print surprises, so your project reaches the press without costly delays.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/print-details-that-matter.webp</image:loc>
+      <image:title>Fewer Print Surprises | pixelGrafik - print details that matter</image:title>
+      <image:caption>Learn how clear briefs, pre-press checks and proofs remove common print surprises, so your project reaches the press without costly delays.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-08.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/print-details-that-matter.webp</image:loc>
+      <image:title>Files for Press and Paper | pixelGrafik - print details that matter</image:title>
+      <image:caption>A practical guide to preparing print files that match the press and paper, covering CMYK, resolution, bleed, trim and the right handover format.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Files for Press and Paper | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>A practical guide to preparing print files that match the press and paper, covering CMYK, resolution, bleed, trim and the right handover format.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-09.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Print Finishing Choices | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Explore laminates, foil, embossing and spot UV, and learn how to choose finishing that adds real value to print work without overspending.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/print-details-that-matter.webp</image:loc>
+      <image:title>Print Finishing Choices | pixelGrafik - print details that matter</image:title>
+      <image:caption>Explore laminates, foil, embossing and spot UV, and learn how to choose finishing that adds real value to print work without overspending.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/blog-post-10.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Considered Print Design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Why tactile details, paper choice and considered finishing make printed work feel as premium as it looks, with practical tips for better print design.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/print-details-that-matter.webp</image:loc>
+      <image:title>Considered Print Design | pixelGrafik - print details that matter</image:title>
+      <image:caption>Why tactile details, paper choice and considered finishing make printed work feel as premium as it looks, with practical tips for better print design.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/graphic-design-usa.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Graphic Designer USA | Brand Identity Studio | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Remote brand identity, logo, packaging, and web design built for US businesses. USD billing, ET-PT overlap, and production-ready files.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>Graphic Designer USA | Brand Identity Studio | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Remote brand identity, logo, packaging, and web design built for US businesses. USD billing, ET-PT overlap, and production-ready files.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/graphic-design-uk.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Graphic Designer UK | Brand Identity Studio | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Thoughtful logo design, print collateral, and brand identity systems for UK organisations. GBP billing, UK hours, and ISO print-ready artwork.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>Graphic Designer UK | Brand Identity Studio | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Thoughtful logo design, print collateral, and brand identity systems for UK organisations. GBP billing, UK hours, and ISO print-ready artwork.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/graphic-design-australia.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Graphic Designer Australia | Design Studio | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Remote brand identity, logo, packaging, and digital design for Australian businesses. AUD quoting, AEST and AWST friendly hours, and press-ready files.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-redesign-when-to-refresh.webp</image:loc>
+      <image:title>Graphic Designer Australia | Design Studio | pixelGrafik - logo redesign when to refresh</image:title>
+      <image:caption>Remote brand identity, logo, packaging, and digital design for Australian businesses. AUD quoting, AEST and AWST friendly hours, and press-ready files.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/watch-logo-animation.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>pixelGrafik Logo Animation | Brand Video - accepta paypal payments</image:title>
+      <image:caption>Watch the pixelGrafik logo animation, then explore logo design, brand identity and the work behind the studio.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/webp/graphic-design-usa.webp</image:loc>
+      <image:title>pixelGrafik Logo Animation | Brand Video - graphic design usa</image:title>
+      <image:caption>Watch the pixelGrafik logo animation, then explore logo design, brand identity and the work behind the studio.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://pixelgrafik.ai.studio/watch-showreel.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>pixelGrafik Design Showreel | Branding, Print &amp; Digital - accepta paypal payments</image:title>
+      <image:caption>Watch the pixelGrafik showreel covering branding, print, packaging and digital design projects for clients worldwide.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/ronin.webp</image:loc>
+      <image:title>pixelGrafik Design Showreel | Branding, Print &amp; Digital - ronin</image:title>
+      <image:caption>Watch the pixelGrafik showreel covering branding, print, packaging and digital design projects for clients worldwide.</image:caption>
+    </image:image>
   </url>
-  <url><loc>https://pixelgrafik.ai.studio/us-ready-deliverables.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/uk-ready-deliverables.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/australia-ready-deliverables.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/logo-design-deliverables.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/logo-handover-guide.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-financial-company-logo.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-visual-notes-app-logo.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-niman-associates-factory.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-aetrio-architectural-designs.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-scarlet-chic-boutique.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-iconic-custom-logo.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-geometrical-logo.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-marketing-agency-logo.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-3d-logo-design.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-sports-logo.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-real-estate-logo.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-monogram.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-geometrical-logo-02.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-hand-drawn-lettering.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-genetic-screening-lab.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-logo-designs-02.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-logo-designs.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-eli-elm.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-boardwalk-realty.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-flawless-supplements.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-simple-peptide-pro.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-catalyst-labs-pro.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-iron-protocol.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-the-miley-clinic.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-tracktech.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-nat-turbos.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-care.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-mk-677.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-powerstroke.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-glock.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-health-clinic.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-tourtripx-vrindavan.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-brij-kishore.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-aura-architecture-studio.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-human-centric-architecture.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-nexus-architecture.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-nexus-architecture-2.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-nexus-architecture-3.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-nexus-architecture-4.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-alpha-omega-peptide.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-altura-global.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-black-vertex.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-mena.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-nadiian.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-luxe-aura.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/project-tara.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://pixelgrafik.ai.studio/videos.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/us-ready-deliverables.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>US-Ready Deliverables and File Handoff | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>See exactly what you receive: AI/EPS/SVG masters, US Letter and Tabloid print files with 0.125 inch bleed, Figma handoff and full IP transfer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/webp/graphic-design-usa.webp</image:loc>
+      <image:title>US-Ready Deliverables and File Handoff | pixelGrafik - graphic design usa</image:title>
+      <image:caption>See exactly what you receive: AI/EPS/SVG masters, US Letter and Tabloid print files with 0.125 inch bleed, Figma handoff and full IP transfer.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/uk-ready-deliverables.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>UK-Ready Deliverables and Print Files | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>See exactly what you receive: vector masters, A-series litho files with 3 mm bleed and FOGRA39 profiles, Figma handoff and full copyright assignment.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/webp/graphic-design-uk.webp</image:loc>
+      <image:title>UK-Ready Deliverables and Print Files | pixelGrafik - graphic design uk</image:title>
+      <image:caption>See exactly what you receive: vector masters, A-series litho files with 3 mm bleed and FOGRA39 profiles, Figma handoff and full copyright assignment.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/australia-ready-deliverables.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Australia-Ready Deliverables and Files | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>See exactly what you receive: vector masters, metric A-series print and signage files, Figma assets and full ownership at final handover.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/webp/graphic-design-australia.webp</image:loc>
+      <image:title>Australia-Ready Deliverables and Files | pixelGrafik - graphic design australia</image:title>
+      <image:caption>See exactly what you receive: vector masters, metric A-series print and signage files, Figma assets and full ownership at final handover.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/logo-design-deliverables.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Logo Design Deliverables: Vector &amp;amp; Brand Kit | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>See exactly what you receive with every logo project: editable AI, EPS &amp;amp; SVG vector masters, CMYK/RGB splits, transparent PNGs, and a concise usage guide.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/assets/og-logo-deliverables.jpg</image:loc>
+      <image:title>Logo Design Deliverables: Vector &amp;amp; Brand Kit | pixelGrafik - og logo deliverables</image:title>
+      <image:caption>See exactly what you receive with every logo project: editable AI, EPS &amp;amp; SVG vector masters, CMYK/RGB splits, transparent PNGs, and a concise usage guide.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/logo-handover-guide.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Logo Handover Guide: Which File to Use | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Which logo file to use for web, print, social, embroidery and more. Folder structure, format tips and quick rules from pixelGrafik.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/assets/og-logo-deliverables.jpg</image:loc>
+      <image:title>Logo Handover Guide: Which File to Use | pixelGrafik - og logo deliverables</image:title>
+      <image:caption>Which logo file to use for web, print, social, embroidery and more. Folder structure, format tips and quick rules from pixelGrafik.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-financial-company-logo.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-hero-new.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer hero new</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-1.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 1</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-2.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 2</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-3.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 3</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-4.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 4</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-5.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 5</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-6.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 6</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-7.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 7</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-8.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 8</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-9.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 9</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-10.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 10</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-11.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 11</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/archer-thumb-12.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - archer thumb 12</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-financial.jpg</image:loc>
+      <image:title>Financial Company Logo - Financial identity | pixelGrafik - logo financial</image:title>
+      <image:caption>Financial Company Logo · Financial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-visual-notes-app-logo.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/visual-notes-hero.webp</image:loc>
+      <image:title>Visual Notes App Logo - App identity | pixelGrafik - visual notes hero</image:title>
+      <image:caption>Visual Notes App Logo · App identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/visual-notes-thumb-1.webp</image:loc>
+      <image:title>Visual Notes App Logo - App identity | pixelGrafik - visual notes thumb 1</image:title>
+      <image:caption>Visual Notes App Logo · App identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/visual-notes-thumb-2.webp</image:loc>
+      <image:title>Visual Notes App Logo - App identity | pixelGrafik - visual notes thumb 2</image:title>
+      <image:caption>Visual Notes App Logo · App identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/visual-notes-thumb-3.webp</image:loc>
+      <image:title>Visual Notes App Logo - App identity | pixelGrafik - visual notes thumb 3</image:title>
+      <image:caption>Visual Notes App Logo · App identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Visual Notes App Logo - App identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Visual Notes App Logo · App identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-visual-notes.png</image:loc>
+      <image:title>Visual Notes App Logo - App identity | pixelGrafik - logo visual notes</image:title>
+      <image:caption>Visual Notes App Logo · App identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-niman-associates-factory.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-niman.jpg</image:loc>
+      <image:title>NIMAN Associates Factory - Industrial identity | pixelGrafik - logo niman</image:title>
+      <image:caption>NIMAN Associates Factory · Industrial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>NIMAN Associates Factory - Industrial identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>NIMAN Associates Factory · Industrial identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-aetrio-architectural-designs.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-aetrio.jpg</image:loc>
+      <image:title>AETRIO Architectural Designs - Architecture identity | pixelGrafik - logo aetrio</image:title>
+      <image:caption>AETRIO Architectural Designs · Architecture identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>AETRIO Architectural Designs - Architecture identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>AETRIO Architectural Designs · Architecture identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-scarlet-chic-boutique.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-scarlet-chic.jpg</image:loc>
+      <image:title>Scarlet Chic Boutique - Retail identity | pixelGrafik - logo scarlet chic</image:title>
+      <image:caption>Scarlet Chic Boutique · Retail identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Scarlet Chic Boutique - Retail identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Scarlet Chic Boutique · Retail identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-iconic-custom-logo.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-iconic-custom.jpg</image:loc>
+      <image:title>Iconic Custom Logo - Custom mark | pixelGrafik - logo iconic custom</image:title>
+      <image:caption>Iconic Custom Logo · Custom mark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Iconic Custom Logo - Custom mark | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Iconic Custom Logo · Custom mark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-geometrical-logo.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-geometrical.jpg</image:loc>
+      <image:title>Geometrical Logo - Geometric mark | pixelGrafik - logo geometrical</image:title>
+      <image:caption>Geometrical Logo · Geometric mark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Geometrical Logo - Geometric mark | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Geometrical Logo · Geometric mark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-marketing-agency-logo.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-marketing-agency.jpg</image:loc>
+      <image:title>Marketing Agency Logo - Agency identity | pixelGrafik - logo marketing agency</image:title>
+      <image:caption>Marketing Agency Logo · Agency identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Marketing Agency Logo - Agency identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Marketing Agency Logo · Agency identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-3d-logo-design.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-3d.webp</image:loc>
+      <image:title>3D Logo Design - Dimensional mark | pixelGrafik - logo 3d</image:title>
+      <image:caption>3D Logo Design · Dimensional mark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>3D Logo Design - Dimensional mark | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>3D Logo Design · Dimensional mark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-sports-logo.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-sports.jpg</image:loc>
+      <image:title>Sports Logo - Sports identity | pixelGrafik - logo sports</image:title>
+      <image:caption>Sports Logo · Sports identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Sports Logo - Sports identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Sports Logo · Sports identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-real-estate-logo.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-real-estate.jpg</image:loc>
+      <image:title>Real Estate Logo - Corporate identity | pixelGrafik - logo real estate</image:title>
+      <image:caption>Real Estate Logo · Corporate identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Real Estate Logo - Corporate identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Real Estate Logo · Corporate identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-monogram.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-monogram.jpg</image:loc>
+      <image:title>Monogram - Lettermark | pixelGrafik - logo monogram</image:title>
+      <image:caption>Monogram · Lettermark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Monogram - Lettermark | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Monogram · Lettermark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-geometrical-logo-02.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-geometrical-2.webp</image:loc>
+      <image:title>Geometrical Logo 02 - Geometric mark | pixelGrafik - logo geometrical 2</image:title>
+      <image:caption>Geometrical Logo 02 · Geometric mark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Geometrical Logo 02 - Geometric mark | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Geometrical Logo 02 · Geometric mark design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-hand-drawn-lettering.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-hand-drawn.jpg</image:loc>
+      <image:title>Hand-Drawn Lettering - Lettering | pixelGrafik - logo hand drawn</image:title>
+      <image:caption>Hand-Drawn Lettering · Lettering design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Hand-Drawn Lettering - Lettering | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Hand-Drawn Lettering · Lettering design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-genetic-screening-lab.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/pgx-hero.webp</image:loc>
+      <image:title>Genetic Screening Lab - Lab identity | pixelGrafik - pgx hero</image:title>
+      <image:caption>Genetic Screening Lab · Lab identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/pgx-thumb-1.webp</image:loc>
+      <image:title>Genetic Screening Lab - Lab identity | pixelGrafik - pgx thumb 1</image:title>
+      <image:caption>Genetic Screening Lab · Lab identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/pgx-thumb-2.webp</image:loc>
+      <image:title>Genetic Screening Lab - Lab identity | pixelGrafik - pgx thumb 2</image:title>
+      <image:caption>Genetic Screening Lab · Lab identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/pgx-thumb-3.webp</image:loc>
+      <image:title>Genetic Screening Lab - Lab identity | pixelGrafik - pgx thumb 3</image:title>
+      <image:caption>Genetic Screening Lab · Lab identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/pgx-thumb-4.webp</image:loc>
+      <image:title>Genetic Screening Lab - Lab identity | pixelGrafik - pgx thumb 4</image:title>
+      <image:caption>Genetic Screening Lab · Lab identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/pgx-thumb-5.webp</image:loc>
+      <image:title>Genetic Screening Lab - Lab identity | pixelGrafik - pgx thumb 5</image:title>
+      <image:caption>Genetic Screening Lab · Lab identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/pgx-thumb-6.webp</image:loc>
+      <image:title>Genetic Screening Lab - Lab identity | pixelGrafik - pgx thumb 6</image:title>
+      <image:caption>Genetic Screening Lab · Lab identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Genetic Screening Lab - Lab identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Genetic Screening Lab · Lab identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-genetic-lab.jpg</image:loc>
+      <image:title>Genetic Screening Lab - Lab identity | pixelGrafik - logo genetic lab</image:title>
+      <image:caption>Genetic Screening Lab · Lab identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-logo-designs-02.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-designs-2.webp</image:loc>
+      <image:title>Logo Designs 02 - Logo collection | pixelGrafik - logo designs 2</image:title>
+      <image:caption>Logo Designs 02 · Logo collection design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Logo Designs 02 - Logo collection | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Logo Designs 02 · Logo collection design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-logo-designs.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/logo-designs.jpg</image:loc>
+      <image:title>Logo Designs - Logo collection | pixelGrafik - logo designs</image:title>
+      <image:caption>Logo Designs · Logo collection design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Logo Designs - Logo collection | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Logo Designs · Logo collection design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-eli-elm.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-eli-home.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - web eli home</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-1.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 1</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-2.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 2</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-5.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 5</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-6.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 6</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-7.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 7</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-8.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 8</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-9.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 9</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-10.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 10</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-11.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 11</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-12.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 12</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-13.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 13</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-14.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 14</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-15.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 15</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-16.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 16</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-17.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 17</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-18.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 18</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-19.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 19</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-20.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 20</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-21.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 21</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-22.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 22</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-23.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 23</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-24.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 24</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-25.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 25</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-26.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 26</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/eli-elm-27.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - eli elm 27</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>ELI &amp;amp; ELM - Website design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>ELI &amp;amp; ELM · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-boardwalk-realty.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-bw-home.webp</image:loc>
+      <image:title>BoardWalk Realty - Website design | pixelGrafik - web bw home</image:title>
+      <image:caption>BoardWalk Realty · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>BoardWalk Realty - Website design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>BoardWalk Realty · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-flawless-supplements.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-flawless.webp</image:loc>
+      <image:title>Flawless Supplements - E-commerce design | pixelGrafik - web supp flawless</image:title>
+      <image:caption>Flawless Supplements · E-commerce design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Flawless Supplements - E-commerce design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Flawless Supplements · E-commerce design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-simple-peptide-pro.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-peptidepro.webp</image:loc>
+      <image:title>Simple Peptide Pro - E-commerce design | pixelGrafik - web supp peptidepro</image:title>
+      <image:caption>Simple Peptide Pro · E-commerce design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Simple Peptide Pro - E-commerce design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Simple Peptide Pro · E-commerce design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-catalyst-labs-pro.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-catalyst.webp</image:loc>
+      <image:title>Catalyst Labs Pro - Website design | pixelGrafik - web supp catalyst</image:title>
+      <image:caption>Catalyst Labs Pro · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Catalyst Labs Pro - Website design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Catalyst Labs Pro · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-iron-protocol.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-supp-iron.webp</image:loc>
+      <image:title>IRON Protocol - Website design | pixelGrafik - web supp iron</image:title>
+      <image:caption>IRON Protocol · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>IRON Protocol - Website design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>IRON Protocol · Website design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-the-miley-clinic.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-miley.webp</image:loc>
+      <image:title>The Miley Clinic - Healthcare site | pixelGrafik - web miley</image:title>
+      <image:caption>The Miley Clinic · Healthcare site design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>The Miley Clinic - Healthcare site | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>The Miley Clinic · Healthcare site design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-tracktech.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/web-tracktech.webp</image:loc>
+      <image:title>TrackTech - Industrial / B2B | pixelGrafik - web tracktech</image:title>
+      <image:caption>TrackTech · Industrial / B2B design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>TrackTech - Industrial / B2B | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>TrackTech · Industrial / B2B design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-nat-turbos.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-automotive-wide.webp</image:loc>
+      <image:title>NAT-TURBOS - Campaign graphics | pixelGrafik - social automotive wide</image:title>
+      <image:caption>NAT-TURBOS · Campaign graphics design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>NAT-TURBOS - Campaign graphics | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>NAT-TURBOS · Campaign graphics design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-care.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-care-square.webp</image:loc>
+      <image:title>Care - Social graphics | pixelGrafik - social care square</image:title>
+      <image:caption>Care · Social graphics design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Care - Social graphics | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Care · Social graphics design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-mk-677.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-mk677-tall.webp</image:loc>
+      <image:title>MK-677 - Social campaign | pixelGrafik - social mk677 tall</image:title>
+      <image:caption>MK-677 · Social campaign design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>MK-677 - Social campaign | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>MK-677 · Social campaign design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-powerstroke.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-spoollogic-tall.webp</image:loc>
+      <image:title>Powerstroke - Campaign design | pixelGrafik - social spoollogic tall</image:title>
+      <image:caption>Powerstroke · Campaign design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Powerstroke - Campaign design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Powerstroke · Campaign design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-glock.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-glock-square.webp</image:loc>
+      <image:title>Glock - Social design | pixelGrafik - social glock square</image:title>
+      <image:caption>Glock · Social design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Glock - Social design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Glock · Social design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-health-clinic.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-health-wide.webp</image:loc>
+      <image:title>Health Clinic - Ad design | pixelGrafik - social health wide</image:title>
+      <image:caption>Health Clinic · Ad design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Health Clinic - Ad design | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Health Clinic · Ad design design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-tourtripx-vrindavan.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-tourtrip-vrindavan-red.jpg</image:loc>
+      <image:title>TourtripX — Vrindavan - Travel campaign | pixelGrafik - social tourtrip vrindavan red</image:title>
+      <image:caption>TourtripX — Vrindavan · Travel campaign design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>TourtripX — Vrindavan - Travel campaign | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>TourtripX — Vrindavan · Travel campaign design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-brij-kishore.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/social-brijkishore-mothersday.jpg</image:loc>
+      <image:title>Brij Kishore - Mother&apos;s Day campaign | pixelGrafik - social brijkishore mothersday</image:title>
+      <image:caption>Brij Kishore · Mother&apos;s Day campaign design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Brij Kishore - Mother&apos;s Day campaign | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Brij Kishore · Mother&apos;s Day campaign design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-aura-architecture-studio.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Aura Architecture Studio - Stationery | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Aura Architecture Studio · Stationery design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/print-design1.webp</image:loc>
+      <image:title>Aura Architecture Studio - Stationery | pixelGrafik - print design1</image:title>
+      <image:caption>Aura Architecture Studio · Stationery design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-human-centric-architecture.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Human-Centric Architecture - Editorial | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Human-Centric Architecture · Editorial design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/print-design2.webp</image:loc>
+      <image:title>Human-Centric Architecture - Editorial | pixelGrafik - print design2</image:title>
+      <image:caption>Human-Centric Architecture · Editorial design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-nexus-architecture.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Nexus Architecture - Stationery | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Nexus Architecture · Stationery design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/print-design3.webp</image:loc>
+      <image:title>Nexus Architecture - Stationery | pixelGrafik - print design3</image:title>
+      <image:caption>Nexus Architecture · Stationery design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-nexus-architecture-2.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Nexus Architecture - Architecture book | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Nexus Architecture · Architecture book design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/print-design4.webp</image:loc>
+      <image:title>Nexus Architecture - Architecture book | pixelGrafik - print design4</image:title>
+      <image:caption>Nexus Architecture · Architecture book design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-nexus-architecture-3.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Nexus Architecture - Packaging | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Nexus Architecture · Packaging design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/print-design5.webp</image:loc>
+      <image:title>Nexus Architecture - Packaging | pixelGrafik - print design5</image:title>
+      <image:caption>Nexus Architecture · Packaging design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-nexus-architecture-4.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Nexus Architecture - Corporate portfolio | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Nexus Architecture · Corporate portfolio design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/print-design6.webp</image:loc>
+      <image:title>Nexus Architecture - Corporate portfolio | pixelGrafik - print design6</image:title>
+      <image:caption>Nexus Architecture · Corporate portfolio design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-alpha-omega-peptide.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/Alpha-Omega-Peptide.webp</image:loc>
+      <image:title>Alpha-Omega-Peptide - Supplement branding | pixelGrafik - Alpha Omega Peptide</image:title>
+      <image:caption>Alpha-Omega-Peptide · Supplement branding design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Alpha-Omega-Peptide - Supplement branding | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Alpha-Omega-Peptide · Supplement branding design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-altura-global.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Altura Global - Corporate identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Altura Global · Corporate identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/branding-1.jpg</image:loc>
+      <image:title>Altura Global - Corporate identity | pixelGrafik - branding 1</image:title>
+      <image:caption>Altura Global · Corporate identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-black-vertex.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Black Vertex - Brand identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Black Vertex · Brand identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/branding-2.jpg</image:loc>
+      <image:title>Black Vertex - Brand identity | pixelGrafik - branding 2</image:title>
+      <image:caption>Black Vertex · Brand identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-mena.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Mena - Cosmetics branding | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Mena · Cosmetics branding design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/branding-3.jpg</image:loc>
+      <image:title>Mena - Cosmetics branding | pixelGrafik - branding 3</image:title>
+      <image:caption>Mena · Cosmetics branding design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-nadiian.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Nadiian - Brand identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Nadiian · Brand identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/branding-4.jpg</image:loc>
+      <image:title>Nadiian - Brand identity | pixelGrafik - branding 4</image:title>
+      <image:caption>Nadiian · Brand identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-luxe-aura.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Luxe Aura - Brand identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Luxe Aura · Brand identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/branding-5.jpg</image:loc>
+      <image:title>Luxe Aura - Brand identity | pixelGrafik - branding 5</image:title>
+      <image:caption>Luxe Aura · Brand identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/project-tara.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Tara - Brand identity | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Tara · Brand identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/branding-6.jpg</image:loc>
+      <image:title>Tara - Brand identity | pixelGrafik - branding 6</image:title>
+      <image:caption>Tara · Brand identity design by pixelGrafik. View the project artwork, deliverables context and related design services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pixelgrafik.ai.studio/videos.html</loc>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/accepta-paypal-payments.webp</image:loc>
+      <image:title>Videos | Brand Animation &amp;amp; Showreel | pixelGrafik - accepta paypal payments</image:title>
+      <image:caption>Watch pixelGrafik brand videos: the logo animation and design showreel covering logo, print, packaging and digital projects.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pixelgrafik.ai.studio/images/ronin.webp</image:loc>
+      <image:title>Videos | Brand Animation &amp;amp; Showreel | pixelGrafik - ronin</image:title>
+      <image:caption>Watch pixelGrafik brand videos: the logo animation and design showreel covering logo, print, packaging and digital projects.</image:caption>
+    </image:image>
+  </url>
 </urlset>
