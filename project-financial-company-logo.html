@@ -107,13 +107,16 @@
     if(t&&(t.id==='close-lightbox'||t.id==='lightbox'))restore();
   },true);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')restore();});
-  var box=document.getElementById('lightbox-img');
-  if(box&&window.MutationObserver){
+  function watch(){
+    var box=document.getElementById('lightbox-img');
+    if(!box||!window.MutationObserver)return;
     new MutationObserver(function(){
       var s=box.getAttribute('src')||'',m=s.match(/archer-thumb-(\d+)\.webp/);
       if(m)box.src='./images/archer-large-'+m[1]+'.webp';
     }).observe(box,{attributes:true,attributeFilter:['src']});
   }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watch);
+  else watch();
 })();
 </script>
 <style>#work-track .project-name{font-size:13px;line-height:1.2;letter-spacing:-.01em}</style></head><body>
