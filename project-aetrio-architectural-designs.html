@@ -25,7 +25,7 @@
   <meta property="og:url" content="https://pixelgrafik.ai.studio/project-aetrio-architectural-designs.html" />
   <meta property="og:site_name" content="pixelGrafik">
   <meta property="og:locale" content="en_IN">
-  <meta property="og:image" content="https://pixelgrafik.ai.studio/images/logo-aetrio.jpg" />
+  <meta property="og:image" content="https://pixelgrafik.ai.studio/images/aetrio-hero.webp" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230D0D0F'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='18' font-weight='bold' text-anchor='middle' fill='%23F1F1EF'%3EP%3C/text%3E%3C/svg%3E">
   <script src="./analytics.js" defer></script>
   <script type="module" crossorigin src="./assets/main-K8M3X5V2.js"></script>
@@ -70,7 +70,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AETRIO Architectural Designs - Architecture identity | pixelGrafik" />
   <meta name="twitter:description" content="AETRIO Architectural Designs · Architecture identity design by pixelGrafik. View the project artwork, deliverables context and related design services." />
-  <meta name="twitter:image" content="https://pixelgrafik.ai.studio/images/logo-aetrio.jpg" />
+  <meta name="twitter:image" content="https://pixelgrafik.ai.studio/images/aetrio-hero.webp" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GTKJ12NZV4"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -90,16 +90,16 @@
 
 <meta property="og:image:width" content="1169" />
 <meta property="og:image:height" content="827" />
-<meta property="og:image:alt" content="AETRIO Architectural Designs triangular geometric logo" />
-<meta name="twitter:image:alt" content="AETRIO Architectural Designs triangular geometric logo" /><script type="application/ld+json">
+<meta property="og:image:alt" content="AETRIO Architectural Designs complete architectural branding presentation with purple triangular logo and modern residence" />
+<meta name="twitter:image:alt" content="AETRIO Architectural Designs complete architectural branding presentation with purple triangular logo and modern residence" /><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ImageObject",
   "name": "AETRIO Architectural Designs - Architecture identity | pixelGrafik",
-  "caption": "AETRIO Architectural Designs triangular geometric logo",
+  "caption": "AETRIO Architectural Designs complete architectural branding presentation with purple triangular logo and modern residence",
   "description": "AETRIO Architectural Designs · Architecture identity design by pixelGrafik. View the project artwork, deliverables context and related design services.",
-  "contentUrl": "https://pixelgrafik.ai.studio/images/logo-aetrio.jpg",
-  "thumbnailUrl": "https://pixelgrafik.ai.studio/images/logo-aetrio.jpg",
+  "contentUrl": "https://pixelgrafik.ai.studio/images/aetrio-hero.webp",
+  "thumbnailUrl": "https://pixelgrafik.ai.studio/images/aetrio-hero.webp",
   "url": "https://pixelgrafik.ai.studio/project-aetrio-architectural-designs.html",
   "creator": {
     "@type": "Person",
@@ -119,6 +119,34 @@
 }
 </script>
 <style>.brief h3{font-size:21px;font-weight:500;letter-spacing:-.02em;margin:34px 0 10px}.brief h3:first-child{margin-top:0}.brief p,.brief ul{margin:0 0 14px;line-height:1.7}.brief ul{padding-left:22px}.brief b{font-weight:500}.brief-meta{margin-bottom:6px!important}.brief-subtitle{font-size:clamp(18px,2vw,24px);font-weight:500;letter-spacing:-.02em;margin:0 0 28px!important}</style>
+<style>#work-track .project-name{font-size:11px;line-height:1.2;letter-spacing:-.01em}#work-track .project-visual{padding:12px}</style>
+<script>
+(function(){
+  function restore(){
+    document.querySelectorAll('#work-track .project img[data-thumb]').forEach(function(i){i.src=i.dataset.thumb;i.removeAttribute('data-thumb');});
+  }
+  document.addEventListener('click',function(ev){
+    var t=ev.target,card=t&&t.closest&&t.closest('#work-track .project');
+    if(card){
+      var img=card.querySelector('img'),full=card.getAttribute('data-full');
+      if(img&&full){img.dataset.thumb=img.getAttribute('src');img.src=full;}
+      return;
+    }
+    if(t&&(t.id==='close-lightbox'||t.id==='lightbox'))restore();
+  },true);
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape')restore();});
+  function watch(){
+    var box=document.getElementById('lightbox-img');
+    if(!box||!window.MutationObserver)return;
+    new MutationObserver(function(){
+      var m=(box.getAttribute('src')||'').match(/aetrio-thumb-(\d+)\.webp/);
+      if(m)box.src='./images/aetrio-large-'+m[1]+'.webp';
+    }).observe(box,{attributes:true,attributeFilter:['src']});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watch);
+  else watch();
+})();
+</script>
 </head><body>
 <a class="sr-only" href="#main">Skip to content</a>
 
@@ -159,11 +187,34 @@
       <p class="body-copy">Brand identity for AETRIO — an architecture and interior design studio defined by bold geometric forms, clean lines and contemporary aesthetics.</p>
       <div class="inline-links"><a href="./contact.html">Start a project <span class="link-arrow" style="color:#ca4237">↗</span></a><a href="./work.html#aetrio-architectural-designs">Back to portfolio <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
     </div>
-    <div class="w-visual" style="border:1px solid var(--line);background:var(--paper-2)"><img src="./images/logo-aetrio.jpg" width="1169" height="827" alt="AETRIO Architectural Designs triangular geometric logo" style="width:100%;height:auto;display:block"></div>
+    <div class="w-visual" style="border:1px solid var(--line);background:var(--paper-2)"><img src="./images/aetrio-hero.webp" width="1126" height="704" alt="AETRIO Architectural Designs complete architectural branding presentation with purple triangular logo and modern residence" style="width:100%;height:auto;display:block"></div>
   </section>
   
+  <section class="section work" id="work">
+    <div class="section-label"><b class="num-circle">02</b> Selected work</div>
+    <div class="work-head"><p class="lead" style="font-size:clamp(20px,2.4vw,30px);">AETRIO architectural branding, stationery, brochures and campaign visuals.</p><div class="filters"><span>All 10</span><span>Brand applications</span></div></div>
+    <div class="work-scroller">
+      <div class="work-grid" id="work-track">
+          <button class="project" type="button" data-full="./images/aetrio-large-1.webp"><div class="project-visual"><img src="./images/aetrio-thumb-1.webp" width="460" height="375" alt="AETRIO architectural campaign visual - structural innovation in quiet light" loading="lazy"><span class="project-name">Structural innovation in quiet light</span></div><div class="project-meta"><span>01 - Brand application</span><span>AETRIO</span></div></button>
+          <button class="project" type="button" data-full="./images/aetrio-large-2.webp"><div class="project-visual"><img src="./images/aetrio-thumb-2.webp" width="460" height="375" alt="AETRIO brand identity stationery set with letterhead, brochure and business cards" loading="lazy"><span class="project-name">Brand identity stationery</span></div><div class="project-meta"><span>02 - Brand application</span><span>AETRIO</span></div></button>
+          <button class="project" type="button" data-full="./images/aetrio-large-3.webp"><div class="project-visual"><img src="./images/aetrio-thumb-3.webp" width="460" height="375" alt="AETRIO triangular purple logo printed on a business envelope" loading="lazy"><span class="project-name">Envelope branding</span></div><div class="project-meta"><span>03 - Brand application</span><span>AETRIO</span></div></button>
+          <button class="project" type="button" data-full="./images/aetrio-large-4.webp"><div class="project-visual"><img src="./images/aetrio-thumb-4.webp" width="460" height="375" alt="AETRIO architectural campaign visual - faceted form meets tactile stone" loading="lazy"><span class="project-name">Faceted form meets tactile stone</span></div><div class="project-meta"><span>04 - Brand application</span><span>AETRIO</span></div></button>
+          <button class="project" type="button" data-full="./images/aetrio-large-5.webp"><div class="project-visual"><img src="./images/aetrio-thumb-5.webp" width="460" height="375" alt="AETRIO Architectural Designs promotional flyer" loading="lazy"><span class="project-name">Architectural flyer</span></div><div class="project-meta"><span>05 - Brand application</span><span>AETRIO</span></div></button>
+          <button class="project" type="button" data-full="./images/aetrio-large-6.webp"><div class="project-visual"><img src="./images/aetrio-thumb-6.webp" width="460" height="375" alt="AETRIO Architectural Designs branded presentation folder" loading="lazy"><span class="project-name">Presentation folder</span></div><div class="project-meta"><span>06 - Brand application</span><span>AETRIO</span></div></button>
+          <button class="project" type="button" data-full="./images/aetrio-large-7.webp"><div class="project-visual"><img src="./images/aetrio-thumb-7.webp" width="460" height="375" alt="AETRIO architectural campaign visual - precision where stone meets bronze" loading="lazy"><span class="project-name">Precision where stone meets bronze</span></div><div class="project-meta"><span>07 - Brand application</span><span>AETRIO</span></div></button>
+          <button class="project" type="button" data-full="./images/aetrio-large-8.webp"><div class="project-visual"><img src="./images/aetrio-thumb-8.webp" width="460" height="375" alt="AETRIO Architectural Designs brochure cover featuring modern residential architecture" loading="lazy"><span class="project-name">Brochure cover</span></div><div class="project-meta"><span>08 - Brand application</span><span>AETRIO</span></div></button>
+          <button class="project" type="button" data-full="./images/aetrio-large-9.webp"><div class="project-visual"><img src="./images/aetrio-thumb-9.webp" width="460" height="375" alt="AETRIO social media creative - quiet proportions in morning light" loading="lazy"><span class="project-name">Social media creative</span></div><div class="project-meta"><span>09 - Brand application</span><span>AETRIO</span></div></button>
+          <button class="project" type="button" data-full="./images/aetrio-large-10.webp"><div class="project-visual"><img src="./images/aetrio-thumb-10.webp" width="460" height="375" alt="AETRIO logo on letterhead and business card stationery" loading="lazy"><span class="project-name">Letterhead and business card</span></div><div class="project-meta"><span>10 - Brand application</span><span>AETRIO</span></div></button>
+      </div>
+      <div class="work-controls">
+        <button class="work-arrow" id="work-prev" type="button" aria-label="Previous projects">&#8592;</button>
+        <span class="work-progress" id="work-progress">01 / 10</span>
+        <button class="work-arrow" id="work-next" type="button" aria-label="Next projects">&#8594;</button>
+      </div>
+    </div>
+  </section>
   <section class="section" id="creative-brief">
-    <div class="section-label"><span class="num-circle">02</span><h2>AETRIO – Architectural Designs</h2></div>
+    <div class="section-label"><span class="num-circle">03</span><h2>AETRIO – Architectural Designs</h2></div>
     <div class="brief">
 <p class="brief-subtitle">Creative Brief &amp; Visual Brand Direction</p>
 <h3>Brand Overview</h3>
@@ -222,7 +273,7 @@
     </div>
   </section>
   <section class="section" id="colour-palette">
-    <div class="section-label"><span class="num-circle">03</span><h2>Colour palette</h2></div>
+    <div class="section-label"><span class="num-circle">04</span><h2>Colour palette</h2></div>
     <p class="body-copy">A vibrant combination of purple, indigo, and blue, balanced with pure white and charcoal grey.</p>
     <div class="s-card" style="margin-top:24px">
       <b>Brand colours</b>
@@ -237,12 +288,12 @@
     </div>
   </section>
   <section class="section">
-    <div class="section-label"><span class="num-circle">04</span><h2>Related service</h2></div>
+    <div class="section-label"><span class="num-circle">05</span><h2>Related service</h2></div>
     <p class="body-copy">See more architecture identity work and how pixelGrafik approaches similar commissions.</p>
     <div class="inline-links"><a href="./logo-design.html">Explore the related service <span class="link-arrow" style="color:#ca4237">↗</span></a><a href="./work.html">View all projects <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
   </section>
   <section class="section t-cta">
-    <div class="section-label"><span class="num-circle">05</span><h2>Next step</h2></div>
+    <div class="section-label"><span class="num-circle">06</span><h2>Next step</h2></div>
     <p class="lead">Have a similar project in mind? Tell us your brief and we will confirm scope and turnaround.</p>
     <div class="inline-links"><a href="./contact.html">Start a project <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
   </section>
