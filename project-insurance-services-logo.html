@@ -25,7 +25,7 @@
   <meta property="og:url" content="https://pixelgrafik.ai.studio/project-insurance-services-logo.html" />
   <meta property="og:site_name" content="pixelGrafik">
   <meta property="og:locale" content="en_IN">
-  <meta property="og:image" content="https://pixelgrafik.ai.studio/images/logo-real-estate.jpg" />
+  <meta property="og:image" content="https://pixelgrafik.ai.studio/images/espana-hero.webp" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230D0D0F'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='18' font-weight='bold' text-anchor='middle' fill='%23F1F1EF'%3EP%3C/text%3E%3C/svg%3E">
   <script src="./analytics.js" defer></script>
   <script type="module" crossorigin src="./assets/main-K8M3X5V2.js"></script>
@@ -70,7 +70,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="España &amp; Associates Insurance Services - Brand Identity | pixelGrafik" />
   <meta name="twitter:description" content="Brand identity refresh and production asset package for España &amp; Associates Insurance Services — EA monogram refinement, typography and brand guidelines by pixelGrafik." />
-  <meta name="twitter:image" content="https://pixelgrafik.ai.studio/images/logo-real-estate.jpg" />
+  <meta name="twitter:image" content="https://pixelgrafik.ai.studio/images/espana-hero.webp" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GTKJ12NZV4"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -90,16 +90,16 @@
 
 <meta property="og:image:width" content="1400" />
 <meta property="og:image:height" content="933" />
-<meta property="og:image:alt" content="Blue and black geometric EA monogram and wordmark for España &amp; Associates Insurance Services" />
-<meta name="twitter:image:alt" content="Blue and black geometric EA monogram and wordmark for España &amp; Associates Insurance Services" /><script type="application/ld+json">
+<meta property="og:image:alt" content="España &amp; Associates Insurance Services office facade featuring the blue and black EA monogram and exterior signage" />
+<meta name="twitter:image:alt" content="España &amp; Associates Insurance Services office facade featuring the blue and black EA monogram and exterior signage" /><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ImageObject",
   "name": "España & Associates Insurance Services - Brand Identity | pixelGrafik",
-  "caption": "Blue and black geometric EA monogram and wordmark for España & Associates Insurance Services",
+  "caption": "España & Associates Insurance Services office facade featuring the blue and black EA monogram and exterior signage",
   "description": "Brand identity refresh and production asset package for España & Associates Insurance Services — EA monogram refinement, typography and brand guidelines by pixelGrafik.",
-  "contentUrl": "https://pixelgrafik.ai.studio/images/logo-real-estate.jpg",
-  "thumbnailUrl": "https://pixelgrafik.ai.studio/images/logo-real-estate.jpg",
+  "contentUrl": "https://pixelgrafik.ai.studio/images/espana-hero.webp",
+  "thumbnailUrl": "https://pixelgrafik.ai.studio/images/espana-hero.webp",
   "url": "https://pixelgrafik.ai.studio/project-insurance-services-logo.html",
   "creator": {
     "@type": "Person",
@@ -119,6 +119,34 @@
 }
 </script>
 <style>.brief h3{font-size:21px;font-weight:500;letter-spacing:-.02em;margin:34px 0 10px}.brief h3:first-child{margin-top:0}.brief p,.brief ul{margin:0 0 14px;line-height:1.7}.brief ul{padding-left:22px}.brief b{font-weight:500}.brief-meta{margin-bottom:6px!important}</style>
+<style>#work-track .project-name{font-size:11px;line-height:1.2;letter-spacing:-.01em}#work-track .project-visual{padding:12px}</style>
+<script>
+(function(){
+  function restore(){
+    document.querySelectorAll('#work-track .project img[data-thumb]').forEach(function(i){i.src=i.dataset.thumb;i.removeAttribute('data-thumb');});
+  }
+  document.addEventListener('click',function(ev){
+    var t=ev.target,card=t&&t.closest&&t.closest('#work-track .project');
+    if(card){
+      var img=card.querySelector('img'),full=card.getAttribute('data-full');
+      if(img&&full){img.dataset.thumb=img.getAttribute('src');img.src=full;}
+      return;
+    }
+    if(t&&(t.id==='close-lightbox'||t.id==='lightbox'))restore();
+  },true);
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape')restore();});
+  function watch(){
+    var box=document.getElementById('lightbox-img');
+    if(!box||!window.MutationObserver)return;
+    new MutationObserver(function(){
+      var m=(box.getAttribute('src')||'').match(/espana-thumb-(\d+)\.webp/);
+      if(m)box.src='./images/espana-large-'+m[1]+'.webp';
+    }).observe(box,{attributes:true,attributeFilter:['src']});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watch);
+  else watch();
+})();
+</script>
 </head><body>
 <a class="sr-only" href="#main">Skip to content</a>
 
@@ -161,8 +189,27 @@
     </div>
     <div class="w-visual" style="border:1px solid var(--line);background:var(--paper-2)"><img src="./images/logo-real-estate.jpg" width="1400" height="933" alt="Blue and black geometric EA monogram and wordmark for España &amp; Associates Insurance Services" style="width:100%;height:auto;display:block"></div>
   </section>
+  <section class="section work" id="work">
+    <div class="section-label"><b class="num-circle">02</b> Selected work</div>
+    <div class="work-head"><p class="lead" style="font-size:clamp(20px,2.4vw,30px);">España &amp; Associates Insurance Services brand applications and photography.</p><div class="filters"><span>All 6</span><span>Brand applications</span></div></div>
+    <div class="work-scroller">
+      <div class="work-grid" id="work-track">
+          <button class="project" type="button" data-full="./images/espana-large-1.webp"><div class="project-visual"><img src="./images/espana-thumb-1.webp" width="460" height="375" alt="España &amp; Associates Insurance Services two-sided insurance solutions brochure with blue and black geometric accents" loading="lazy"><span class="project-name">Insurance solutions brochure</span></div><div class="project-meta"><span>01 - Brand application</span><span>ESPAÑA &amp; ASSOCIATES</span></div></button>
+          <button class="project" type="button" data-full="./images/espana-large-2.webp"><div class="project-visual"><img src="./images/espana-thumb-2.webp" width="460" height="375" alt="Insurance advisor consulting with clients at a table in front of an España &amp; Associates branded office wall" loading="lazy"><span class="project-name">Client advisory meeting</span></div><div class="project-meta"><span>02 - Brand application</span><span>ESPAÑA &amp; ASSOCIATES</span></div></button>
+          <button class="project" type="button" data-full="./images/espana-large-3.webp"><div class="project-visual"><img src="./images/espana-thumb-3.webp" width="460" height="375" alt="España &amp; Associates Insurance Services flyer for trusted insurance and risk management" loading="lazy"><span class="project-name">Insurance &amp; risk flyer</span></div><div class="project-meta"><span>03 - Brand application</span><span>ESPAÑA &amp; ASSOCIATES</span></div></button>
+          <button class="project" type="button" data-full="./images/espana-large-4.webp"><div class="project-visual"><img src="./images/espana-thumb-4.webp" width="460" height="375" alt="Blue and black España &amp; Associates Insurance Services presentation folder with business card" loading="lazy"><span class="project-name">Presentation folder</span></div><div class="project-meta"><span>04 - Brand application</span><span>ESPAÑA &amp; ASSOCIATES</span></div></button>
+          <button class="project" type="button" data-full="./images/espana-large-5.webp"><div class="project-visual"><img src="./images/espana-thumb-5.webp" width="460" height="375" alt="España &amp; Associates Insurance Services representative in a charcoal suit and blue tie in the branded office" loading="lazy"><span class="project-name">Brand representative</span></div><div class="project-meta"><span>05 - Brand application</span><span>ESPAÑA &amp; ASSOCIATES</span></div></button>
+          <button class="project" type="button" data-full="./images/espana-large-6.webp"><div class="project-visual"><img src="./images/espana-thumb-6.webp" width="460" height="375" alt="España &amp; Associates Insurance Services letterhead, business card and envelope stationery set" loading="lazy"><span class="project-name">Business stationery</span></div><div class="project-meta"><span>06 - Brand application</span><span>ESPAÑA &amp; ASSOCIATES</span></div></button>
+      </div>
+      <div class="work-controls">
+        <button class="work-arrow" id="work-prev" type="button" aria-label="Previous projects">&#8592;</button>
+        <span class="work-progress" id="work-progress">01 / 06</span>
+        <button class="work-arrow" id="work-next" type="button" aria-label="Next projects">&#8594;</button>
+      </div>
+    </div>
+  </section>
   <section class="section" id="creative-brief">
-    <div class="section-label"><span class="num-circle">02</span><h2>Project Brief</h2></div>
+    <div class="section-label"><span class="num-circle">03</span><h2>Project Brief</h2></div>
     <div class="brief">
 <h3>Project Brief: España &amp; Associates Insurance Services</h3>
 <p class="brief-meta"><b>Studio:</b> pixelGrafik</p>
@@ -228,7 +275,7 @@
     </div>
   </section>
   <section class="section" id="colour-palette">
-    <div class="section-label"><span class="num-circle">03</span><h2>Colour palette</h2></div>
+    <div class="section-label"><span class="num-circle">04</span><h2>Colour palette</h2></div>
     <p class="body-copy">Corporate blue paired with black and charcoal gray for a timeless, authoritative corporate identity.</p>
     <div class="s-card" style="margin-top:24px">
       <b>Brand colours</b>
@@ -241,12 +288,12 @@
     </div>
   </section>
   <section class="section">
-    <div class="section-label"><span class="num-circle">04</span><h2>Related service</h2></div>
+    <div class="section-label"><span class="num-circle">05</span><h2>Related service</h2></div>
     <p class="body-copy">See more insurance and corporate identity work and how pixelGrafik approaches similar commissions.</p>
     <div class="inline-links"><a href="./brand-identity-design.html">Explore the related service <span class="link-arrow" style="color:#ca4237">↗</span></a><a href="./work.html">View all projects <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
   </section>
   <section class="section t-cta">
-    <div class="section-label"><span class="num-circle">05</span><h2>Next step</h2></div>
+    <div class="section-label"><span class="num-circle">06</span><h2>Next step</h2></div>
     <p class="lead">Have a similar project in mind? Tell us your brief and we will confirm scope and turnaround.</p>
     <div class="inline-links"><a href="./contact.html">Start a project <span class="link-arrow" style="color:#ca4237">↗</span></a></div>
   </section>
